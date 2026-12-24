@@ -1,6 +1,24 @@
 {
   "games": [
     {
+      "id": "5773950",
+      "name": "ABNORMAL HOSPITALITY Soundtrack",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773950/9e1477745ed910a6ca7c228511668d86235bd3c2/capsule_616x353.jpg?t=1797015088",
+      "url": "https://store.steampowered.com/app/5773950/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5736650",
+      "name": "Burning Boat",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5736650/1a075c83725aef3d3eb43361801b3c434f1cb2cd/capsule_616x353.jpg?t=1797927104",
+      "url": "https://store.steampowered.com/app/5736650/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4466430",
       "name": "Caspian's Quest",
       "status": "Upcoming",
@@ -10,12 +28,12 @@
       "source": "Steam featured categories"
     },
     {
-      "id": "5635240",
-      "name": "Desktop Mate hololive Ninomae Ina'nis DLC",
+      "id": "5844230",
+      "name": "Chess Champs - Supporter Pack",
       "status": "Upcoming",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635240/e003bbebd651e71bd22e12dd798aa9ce60877370/capsule_616x353.jpg?t=1798080939",
-      "url": "https://store.steampowered.com/app/5635240/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5844230/156b6db0ca4843f6415fbbe44a1a3d2108edb71e/capsule_616x353.jpg?t=1798018198",
+      "url": "https://store.steampowered.com/app/5844230/",
       "source": "Steam featured categories"
     },
     {
@@ -28,6 +46,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4979060",
+      "name": "END_LINE_65",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4979060/d2f3b25a4e130ecb0470ab65d1e3d9b48a7d5249/capsule_616x353.jpg?t=1797619055",
+      "url": "https://store.steampowered.com/app/4979060/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5571380",
       "name": "Epic Loads: Hiro's Wish",
       "status": "Upcoming",
@@ -37,12 +64,48 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5776790",
+      "name": "FlashBoss - Persian Pareto 1",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5776790/345f016ba8d78764c96a8b3c4b34bbab4d41d7dc/capsule_616x353.jpg?t=1797896009",
+      "url": "https://store.steampowered.com/app/5776790/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5776800",
+      "name": "FlashBoss - Persian Pareto 2",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5776800/f2177167d738fd0d3e05f1999bc557db8fc54cad/capsule_616x353.jpg?t=1797930821",
+      "url": "https://store.steampowered.com/app/5776800/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5538960",
       "name": "Han River Swan Boats Demo",
       "status": "Upcoming",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538960/a64c44c6c28b3ec928596f2ed341fdd61a1789bf/capsule_616x353.jpg?t=1798034929",
       "url": "https://store.steampowered.com/app/5538960/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5521270",
+      "name": "LingoCrew",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521270/e31d00cd94055a7d73152e36ff9990f455c4e15e/capsule_616x353_alt_assets_1.jpg?t=1798028149",
+      "url": "https://store.steampowered.com/app/5521270/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5888800",
+      "name": "LingoCrew - Maimai, Let’s Go Fishing!",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5888800/8ee179e263c8818b32eed00d6a5166641fadeb08/capsule_616x353.jpg?t=1797912983",
+      "url": "https://store.steampowered.com/app/5888800/",
       "source": "Steam featured categories"
     },
     {
@@ -91,12 +154,39 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5824630",
+      "name": "Voidstone",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824630/8343fb0b271a9a1f5fd26fd2694cddfb609641fc/capsule_616x353.jpg?t=1797522919",
+      "url": "https://store.steampowered.com/app/5824630/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "2607340",
+      "name": "VPet - Travel Pet",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2607340/8af031ec5021ecb8739996e021591fba28014c0b/capsule_616x353.jpg?t=1796849130",
+      "url": "https://store.steampowered.com/app/2607340/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5518400",
       "name": "A Game About Digging For Worms",
       "status": "Released",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518400/c1c936485d9fce70a60d26e0afbe826ff7519b40/capsule_616x353.jpg?t=1798065930",
       "url": "https://store.steampowered.com/app/5518400/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5219870",
+      "name": "Academy Anomaly",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219870/6630f0939d98581c6040afd9d41a091fd3bae5c7/capsule_616x353.jpg?t=1798097741",
+      "url": "https://store.steampowered.com/app/5219870/",
       "source": "Steam featured categories"
     },
     {
@@ -115,6 +205,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430380/cf6397ad9fdb454598d5269b33ac2b544614eaae/capsule_616x353.jpg?t=1798060627",
       "url": "https://store.steampowered.com/app/5430380/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4926900",
+      "name": "Bato Battle",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4926900/bc02db94dd50164e037577bfa1914fc144af02f5/capsule_616x353.jpg?t=1798098476",
+      "url": "https://store.steampowered.com/app/4926900/",
       "source": "Steam featured categories"
     },
     {
@@ -163,12 +262,93 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4487590",
+      "name": "Chicken Inc.",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4487590/a849192b542577d6e925af257932c98d99f91a75/capsule_616x353.jpg?t=1798087563",
+      "url": "https://store.steampowered.com/app/4487590/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "3357660",
+      "name": "Christmas Bazaar - Manager Simulator",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357660/df5843643863ae0f4e7de50bf80084cdcb2c110b/capsule_616x353.jpg?t=1798107071",
+      "url": "https://store.steampowered.com/app/3357660/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "3586090",
+      "name": "Cthulhu Mythos RPG: Call of the Crystal Plus",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3586090/f55f774db06e061944df35fcf4a94137b9c64ab8/capsule_616x353.jpg?t=1798070458",
+      "url": "https://store.steampowered.com/app/3586090/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5643400",
+      "name": "Cyclomachy",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643400/8f2257cf4cd5507d256b5206eada2a8daf41ec8f/capsule_616x353.jpg?t=1798083641",
+      "url": "https://store.steampowered.com/app/5643400/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5756280",
+      "name": "Debt",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5756280/3d54ed9cb32f318f6a22842abe6a7e096e5e14d7/capsule_616x353.jpg?t=1798080054",
+      "url": "https://store.steampowered.com/app/5756280/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5635240",
+      "name": "Desktop Mate hololive Ninomae Ina'nis DLC",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5635240/e003bbebd651e71bd22e12dd798aa9ce60877370/capsule_616x353.jpg?t=1798081948",
+      "url": "https://store.steampowered.com/app/5635240/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5385240",
+      "name": "Desktop Pet: Your Chibi Friend",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5385240/b080ddfafaaf018b7fd80c21b0345cb5b2a1aab8/capsule_616x353.jpg?t=1798097558",
+      "url": "https://store.steampowered.com/app/5385240/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5221280",
+      "name": "Dinosaur Quiz Trivia - Prehistoric Brain Challenge",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5221280/54aad5e8ee50b4f28bfd3d4222fab2d5d9d64933/capsule_616x353.jpg?t=1798081760",
+      "url": "https://store.steampowered.com/app/5221280/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5300330",
       "name": "Drift Riot",
       "status": "Released",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/9bfc45d0f90d0c6132ccfcee9421c98de64c94f5/capsule_616x353.jpg?t=1798048759",
       "url": "https://store.steampowered.com/app/5300330/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4036510",
+      "name": "EGGREGIOUS",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4036510/0e4edd5214353101695debdf69d66f95390c29ff/capsule_616x353.jpg?t=1798104304",
+      "url": "https://store.steampowered.com/app/4036510/",
       "source": "Steam featured categories"
     },
     {
@@ -190,6 +370,24 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5733600",
+      "name": "Four Seasons Yard",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733600/c5967c07b4f7033bd286982152f757bc11b59e5b/capsule_616x353.jpg?t=1798100301",
+      "url": "https://store.steampowered.com/app/5733600/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5050200",
+      "name": "Gold Seller",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050200/e5a367c219b2422d54143eac5d8944c70841705a/capsule_616x353.jpg?t=1798100605",
+      "url": "https://store.steampowered.com/app/5050200/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5673950",
       "name": "Ho Ho Oh No!",
       "status": "Released",
@@ -199,12 +397,30 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5633310",
+      "name": "HT desktop",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633310/b64ca6751ea88fc904833356cb8b900039118dfb/capsule_616x353.jpg?t=1798099813",
+      "url": "https://store.steampowered.com/app/5633310/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5605790",
       "name": "I, TANK",
       "status": "Released",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605790/29598a365d6981d5423bcb777022921ebf9cefe1/capsule_616x353.jpg?t=1798049277",
       "url": "https://store.steampowered.com/app/5605790/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5695160",
+      "name": "IROMIZU: Pour & Paint",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695160/14c482de9ab4331d37a2ac5be3636032a5c910c3/capsule_616x353.jpg?t=1798099822",
+      "url": "https://store.steampowered.com/app/5695160/",
       "source": "Steam featured categories"
     },
     {
@@ -223,6 +439,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/756360/9d09c8d4ea92d7ad4b4e0d99cbdfb2e47f8c88f3/capsule_616x353.jpg?t=1798076755",
       "url": "https://store.steampowered.com/app/756360/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5535820",
+      "name": "Little Cooks",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535820/ad159a7ff6197d97f4ba27f4c2afa61107cc6590/capsule_616x353.jpg?t=1798102608",
+      "url": "https://store.steampowered.com/app/5535820/",
       "source": "Steam featured categories"
     },
     {
@@ -253,6 +478,33 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5484670",
+      "name": "Needle In A Haystack Together",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484670/f21d2a9843a3a6423b56851be69f0a440f4d9049/capsule_616x353.jpg?t=1798107600",
+      "url": "https://store.steampowered.com/app/5484670/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5649130",
+      "name": "No Questions Asked? As If!",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649130/7ba0068f6e1001bee2b75f9158776363684027bf/capsule_616x353.jpg?t=1798099462",
+      "url": "https://store.steampowered.com/app/5649130/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5704030",
+      "name": "Party Party Time Super",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5704030/9526b3b135359e9983c421e99f34940769370a77/capsule_616x353.jpg?t=1798070828",
+      "url": "https://store.steampowered.com/app/5704030/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4519230",
       "name": "Penguin Pirates",
       "status": "Released",
@@ -280,12 +532,39 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5795690",
+      "name": "Rhyme Invasion",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795690/581ee254a472f6616ebd55fe630c9827924439ee/capsule_616x353.jpg?t=1798093047",
+      "url": "https://store.steampowered.com/app/5795690/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5591880",
       "name": "Rogue AI Ate My Love Life",
       "status": "Released",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5591880/027e56a1101c616ace72d96ae563de4548ccaf23/capsule_616x353.jpg?t=1798050262",
       "url": "https://store.steampowered.com/app/5591880/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5696360",
+      "name": "ROLLKEEPER",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5696360/624103f9c5aabba344d1c89c3281e6f9b614ebd3/capsule_616x353.jpg?t=1798102464",
+      "url": "https://store.steampowered.com/app/5696360/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5771150",
+      "name": "Ruins and Heroes: RahGame",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771150/2a4f178721726906fed192a98500e07ab9d5ea85/capsule_616x353.jpg?t=1798103751",
+      "url": "https://store.steampowered.com/app/5771150/",
       "source": "Steam featured categories"
     },
     {
@@ -307,6 +586,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4682940",
+      "name": "Sole Ruler",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682940/7770a1a89bb8e7b93143f0c06b70f1b8433f3f0e/capsule_616x353.jpg?t=1798098097",
+      "url": "https://store.steampowered.com/app/4682940/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4668830",
       "name": "SPACEL",
       "status": "Released",
@@ -316,12 +604,39 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5535980",
+      "name": "Sprout",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535980/7b8a88ed3b037aa252c370b3d466874e70869233/capsule_616x353.jpg?t=1798072607",
+      "url": "https://store.steampowered.com/app/5535980/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4998980",
       "name": "Stellar Orbit",
       "status": "Released",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4998980/2aa3087ad8631fbcd069f25090c92d66e34b20c2/capsule_616x353.jpg?t=1798058182",
       "url": "https://store.steampowered.com/app/4998980/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4725420",
+      "name": "Super Magic Ball ! Home Run Derby",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4725420/cfb7a13519b948d84e5c967cc26d2cfd2f2ebc02/capsule_616x353.jpg?t=1798106368",
+      "url": "https://store.steampowered.com/app/4725420/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "3789710",
+      "name": "THE ARMED SIBLINGS",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3789710/0560f1d748203bd774566792ee50437c713d12a5/capsule_616x353.jpg?t=1798100227",
+      "url": "https://store.steampowered.com/app/3789710/",
       "source": "Steam featured categories"
     },
     {
@@ -340,6 +655,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4438840/bb40ce7bdd00f47648ea6b977d6120580802ecc1/capsule_616x353.jpg?t=1798048923",
       "url": "https://store.steampowered.com/app/4438840/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "1189410",
+      "name": "Whisperwood Idle",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1189410/66a4f2f16cef6f80bc45cd99effbc32633a67f18/capsule_616x353.jpg?t=1798093016",
+      "url": "https://store.steampowered.com/app/1189410/",
       "source": "Steam featured categories"
     },
     {
