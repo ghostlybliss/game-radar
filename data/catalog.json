@@ -10,6 +10,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5794040",
+      "name": "ART NOIRE: Valentine",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794040/809e8588e82ee637c9b221ebfe3c51ccf331ff6f/capsule_616x353.jpg?t=1797404849",
+      "url": "https://store.steampowered.com/app/5794040/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5719610",
       "name": "Battle Hanafuda - Original Sound Track",
       "status": "Upcoming",
@@ -100,15 +109,6 @@
       "source": "Steam featured categories"
     },
     {
-      "id": "4172060",
-      "name": "DRAMAtical Murder re:code NITRO ARCHIVE",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4172060/339d722ebeee773f68eb46bc02fad569cacd0dea/capsule_616x353.jpg?t=1797909704",
-      "url": "https://store.steampowered.com/app/4172060/",
-      "source": "Steam featured categories"
-    },
-    {
       "id": "5571380",
       "name": "Epic Loads: Hiro's Wish",
       "status": "Upcoming",
@@ -172,6 +172,24 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5303230",
+      "name": "Kingdom Puzzles",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303230/13179d421615e8e4f693d1dc435a1a9be779486b/capsule_616x353.jpg?t=1798076067",
+      "url": "https://store.steampowered.com/app/5303230/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5769770",
+      "name": "Lamplighters",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5769770/8d9aa16171f608b571244cea423dce55f00fdc37/capsule_616x353.jpg?t=1797303881",
+      "url": "https://store.steampowered.com/app/5769770/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5888800",
       "name": "LingoCrew - Maimai, Let’s Go Fishing!",
       "status": "Upcoming",
@@ -181,12 +199,30 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5836440",
+      "name": "Little Lodger",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836440/4b2778cc071bfecdf3c37a342a1285fb55129d90/capsule_616x353.jpg?t=1798189648",
+      "url": "https://store.steampowered.com/app/5836440/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5872430",
       "name": "Mind Over Dice Demo",
       "status": "Upcoming",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5872430/61e6082c244b47158a0cf54b6ad9a8eaa6256239/capsule_616x353.jpg?t=1797192271",
       "url": "https://store.steampowered.com/app/5872430/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4752680",
+      "name": "Osoroku",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4752680/97ef03742805734e7a45fbf44da91b94f65e08ae/capsule_616x353.jpg?t=1798189197",
+      "url": "https://store.steampowered.com/app/4752680/",
       "source": "Steam featured categories"
     },
     {
@@ -289,6 +325,24 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4758540",
+      "name": "TL;DR",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4758540/9221be7c45ffd4d269397d739d1867c9c8887d20/capsule_616x353.jpg?t=1798189213",
+      "url": "https://store.steampowered.com/app/4758540/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5631290",
+      "name": "Totally Qualified",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631290/2a42baa303d3174dc866b49a06a50437a477127d/capsule_616x353.jpg?t=1796254008",
+      "url": "https://store.steampowered.com/app/5631290/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "3798500",
       "name": "Tower of Elyndium",
       "status": "Upcoming",
@@ -298,12 +352,30 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4651180",
+      "name": "Virtual Karting",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4651180/331b3d66e2929873cb5143cd27adc436ce7cc315/capsule_616x353.jpg?t=1798025437",
+      "url": "https://store.steampowered.com/app/4651180/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5824630",
       "name": "Voidstone",
       "status": "Upcoming",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824630/8343fb0b271a9a1f5fd26fd2694cddfb609641fc/capsule_616x353.jpg?t=1797522919",
       "url": "https://store.steampowered.com/app/5824630/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5578110",
+      "name": "Waterscape Atlas",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578110/e31577f1dcc5f367a230ca2e2524d8fdc4be2976/capsule_616x353.jpg?t=1798188780",
+      "url": "https://store.steampowered.com/app/5578110/",
       "source": "Steam featured categories"
     },
     {
@@ -322,6 +394,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5901550/f0185e79cee5363ccda1ab846293a6a39c99a8d3/capsule_616x353.jpg?t=1797722776",
       "url": "https://store.steampowered.com/app/5901550/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5796660",
+      "name": "デス内見",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796660/58cc619000dabc75a6bd8eacf3928b4f0bfcc07a/capsule_616x353.jpg?t=1798189594",
+      "url": "https://store.steampowered.com/app/5796660/",
       "source": "Steam featured categories"
     },
     {
@@ -370,6 +451,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5608930",
+      "name": "Alchemage Re",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608930/c19f48cf22c7e29aadcdeaf9faf8ef003c60065d/capsule_616x353.jpg?t=1798180121",
+      "url": "https://store.steampowered.com/app/5608930/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5490130",
       "name": "Amezida",
       "status": "Released",
@@ -394,6 +484,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5714680/5d5e15c15b3d15d61e98f7fd128016850f41adf0/capsule_616x353.jpg?t=1798124437",
       "url": "https://store.steampowered.com/app/5714680/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4663870",
+      "name": "Bake Masters",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4663870/e0c74a556ad0cebd30e09b16cf8e3ca613d47db7/capsule_616x353.jpg?t=1798162244",
+      "url": "https://store.steampowered.com/app/4663870/",
       "source": "Steam featured categories"
     },
     {
@@ -448,6 +547,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5621850/3f3e3ff5d18f89be8a00510828eee26c80a3aa1a/capsule_616x353.jpg?t=1798120810",
       "url": "https://store.steampowered.com/app/5621850/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5046600",
+      "name": "BunnyGalSanta",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046600/2436ac6c385d651626db2c8ad2243af8e557cb03/capsule_616x353.jpg?t=1798176574",
+      "url": "https://store.steampowered.com/app/5046600/",
       "source": "Steam featured categories"
     },
     {
@@ -538,6 +646,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643400/8f2257cf4cd5507d256b5206eada2a8daf41ec8f/capsule_616x353.jpg?t=1798083641",
       "url": "https://store.steampowered.com/app/5643400/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4754730",
+      "name": "Cypris",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4754730/6579242d679a511935f7d221b5f013774398cf7a/capsule_616x353.jpg?t=1798171468",
+      "url": "https://store.steampowered.com/app/4754730/",
       "source": "Steam featured categories"
     },
     {
@@ -640,12 +757,30 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4172060",
+      "name": "DRAMAtical Murder re:code NITRO ARCHIVE",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4172060/339d722ebeee773f68eb46bc02fad569cacd0dea/capsule_616x353.jpg?t=1798166724",
+      "url": "https://store.steampowered.com/app/4172060/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5300330",
       "name": "Drift Riot",
       "status": "Released",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/9bfc45d0f90d0c6132ccfcee9421c98de64c94f5/capsule_616x353.jpg?t=1798048759",
       "url": "https://store.steampowered.com/app/5300330/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5108340",
+      "name": "Duck Duck Grenade",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5108340/5cacd3af1e6bbe7670ace2ce4ad41c107ecb4bb3/capsule_616x353.jpg?t=1798185424",
+      "url": "https://store.steampowered.com/app/5108340/",
       "source": "Steam featured categories"
     },
     {
@@ -712,6 +847,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5609820",
+      "name": "Filthy Rich: Click Click Clean!",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609820/a831184170aed8b2d4e357d676af800d7b851796/capsule_616x353.jpg?t=1798186273",
+      "url": "https://store.steampowered.com/app/5609820/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5623920",
       "name": "FIREDAMP",
       "status": "Released",
@@ -730,12 +874,30 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4912320",
+      "name": "Forturia: Trade Route Pioneers",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4912320/bec669080016f73296c25e3c2514fe5b1417fed2/capsule_616x353.jpg?t=1798184183",
+      "url": "https://store.steampowered.com/app/4912320/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5733600",
       "name": "Four Seasons Yard",
       "status": "Released",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733600/c5967c07b4f7033bd286982152f757bc11b59e5b/capsule_616x353.jpg?t=1798100301",
       "url": "https://store.steampowered.com/app/5733600/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5409760",
+      "name": "Futa World: Flesh Farm of Futanari Dairy Cows",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5409760/06d3528eb30acc0db8aed2fc7c7ee166e31981f0/capsule_616x353.jpg?t=1798166789",
+      "url": "https://store.steampowered.com/app/5409760/",
       "source": "Steam featured categories"
     },
     {
@@ -754,6 +916,24 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5050200/e5a367c219b2422d54143eac5d8944c70841705a/capsule_616x353.jpg?t=1798100605",
       "url": "https://store.steampowered.com/app/5050200/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5094770",
+      "name": "Golf Orbit",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5094770/577c301da210d9c40b474a0810b9aaedf7ee8d35/capsule_616x353.jpg?t=1798186048",
+      "url": "https://store.steampowered.com/app/5094770/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5663770",
+      "name": "Gorilla vs 100 Humans",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5663770/a31a5874f813eab0ca2d5898d84ecc5cbdba957f/capsule_616x353.jpg?t=1798162680",
+      "url": "https://store.steampowered.com/app/5663770/",
       "source": "Steam featured categories"
     },
     {
@@ -811,6 +991,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5763220",
+      "name": "Just Fuck My Shit Up",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5763220/d0b28179eb9c31355fd1b3f99c6b023df8d54211/capsule_616x353.jpg?t=1798177211",
+      "url": "https://store.steampowered.com/app/5763220/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5676970",
       "name": "Kakushigami | 隠し神",
       "status": "Released",
@@ -835,6 +1024,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5521270/e31d00cd94055a7d73152e36ff9990f455c4e15e/capsule_616x353_alt_assets_1.jpg?t=1798113548",
       "url": "https://store.steampowered.com/app/5521270/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5715200",
+      "name": "Little Cast",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5715200/0ced7a12b889db071a2e84bdd415b1d9fc2bfe5a/capsule_616x353.jpg?t=1798162848",
+      "url": "https://store.steampowered.com/app/5715200/",
       "source": "Steam featured categories"
     },
     {
@@ -970,6 +1168,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5064830/2dd1ca18e191cbb91b5dd67ecba212e09ee1a3a9/capsule_616x353.jpg?t=1798122973",
       "url": "https://store.steampowered.com/app/5064830/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5039610",
+      "name": "Paper Bride 8 Tree of Myriadborn",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5039610/73bb3c42b9800175d6685268621d0868287ee0da/capsule_616x353.jpg?t=1798162952",
+      "url": "https://store.steampowered.com/app/5039610/",
       "source": "Steam featured categories"
     },
     {
@@ -1117,6 +1324,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "3660780",
+      "name": "Running Goo",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3660780/1fcec9e245e3b0e373eb2da407b73c4f2ea29e61/capsule_616x353.jpg?t=1798175615",
+      "url": "https://store.steampowered.com/app/3660780/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5771780",
       "name": "Santa's Plush Sorter",
       "status": "Released",
@@ -1159,6 +1375,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689490/4c510b3195e6ea0bcdeed11595ee6f102d78c950/capsule_616x353.jpg?t=1798131875",
       "url": "https://store.steampowered.com/app/5689490/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5617150",
+      "name": "Shardfall",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617150/d21fe05713ff2935f4cf0e5e0e377dec8f1561f3/capsule_616x353.jpg?t=1798177201",
+      "url": "https://store.steampowered.com/app/5617150/",
       "source": "Steam featured categories"
     },
     {
@@ -1216,12 +1441,30 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5400200",
+      "name": "Spring Breeze Shokudo",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5400200/6548372ff2071823432014a63ded1e9ce6905c6d/capsule_616x353.jpg?t=1798186892",
+      "url": "https://store.steampowered.com/app/5400200/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5535980",
       "name": "Sprout",
       "status": "Released",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535980/7b8a88ed3b037aa252c370b3d466874e70869233/capsule_616x353.jpg?t=1798072607",
       "url": "https://store.steampowered.com/app/5535980/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5493390",
+      "name": "Starship vs Everything",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493390/cafd44eb82d22ab0b213164e3a695798eb2666c5/capsule_616x353.jpg?t=1798188269",
+      "url": "https://store.steampowered.com/app/5493390/",
       "source": "Steam featured categories"
     },
     {
@@ -1270,6 +1513,24 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5656660",
+      "name": "Tela Shuttle",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656660/1d5c9989004fc230edadfb35681f41b879daaf3e/capsule_616x353.jpg?t=1798183890",
+      "url": "https://store.steampowered.com/app/5656660/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5784420",
+      "name": "That Mini Putt Game",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5784420/cc88ab8a5e0f7c4da924355e4e83c4efddc710e2/capsule_616x353.jpg?t=1798185659",
+      "url": "https://store.steampowered.com/app/5784420/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5765180",
       "name": "The Ancients",
       "status": "Released",
@@ -1294,6 +1555,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564380/d1cfea7d356c01e8ddd5aad9446566dfee673048/capsule_616x353.jpg?t=1798165824",
       "url": "https://store.steampowered.com/app/3564380/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4621840",
+      "name": "The Fun-gi Haven",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4621840/67c2cb221738fc8d8e2ec3bb332d4d1d9341a67c/capsule_616x353.jpg?t=1798163983",
+      "url": "https://store.steampowered.com/app/4621840/",
       "source": "Steam featured categories"
     },
     {
@@ -1369,12 +1639,30 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4945920",
+      "name": "VIZZA",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4945920/5d1eac073e9565e2ab5ba80bf091268ef2171241/capsule_616x353.jpg?t=1798170882",
+      "url": "https://store.steampowered.com/app/4945920/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "2607340",
       "name": "VPet - Travel Pet",
       "status": "Released",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2607340/8af031ec5021ecb8739996e021591fba28014c0b/capsule_616x353.jpg?t=1798114734",
       "url": "https://store.steampowered.com/app/2607340/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4258170",
+      "name": "VRM Mate",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258170/c15a8ffd75ff51e572480a4453b101c4edbd04de/capsule_616x353.jpg?t=1798184973",
+      "url": "https://store.steampowered.com/app/4258170/",
       "source": "Steam featured categories"
     },
     {
@@ -1405,6 +1693,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5219030",
+      "name": "YumeGirl",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219030/5ab52107134f9fcdeecb67b9d56b7b5ca23d943c/capsule_616x353.jpg?t=1798186904",
+      "url": "https://store.steampowered.com/app/5219030/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5669360",
       "name": "Zombie Rapture Blue",
       "status": "Released",
@@ -1429,6 +1726,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5765590/b54c9de77cf35557f2a0151a0a531881810f7f88/capsule_616x353.jpg?t=1798124427",
       "url": "https://store.steampowered.com/app/5765590/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5588330",
+      "name": "纸牌矿工",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5588330/3760f5eb220ff7dfbfcc343ef5601d46e70b1105/capsule_616x353.jpg?t=1798186778",
+      "url": "https://store.steampowered.com/app/5588330/",
       "source": "Steam featured categories"
     },
     {
