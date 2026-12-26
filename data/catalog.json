@@ -595,6 +595,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5343140",
+      "name": "A.M.B.E.R. PROTOCOL",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5343140/388f28fb9efd622a7d08d9a851cd262b5bc0f2b8/capsule_616x353.jpg?t=1798304825",
+      "url": "https://store.steampowered.com/app/5343140/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5219870",
       "name": "Academy Anomaly",
       "status": "Released",
@@ -646,6 +655,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5608930/c19f48cf22c7e29aadcdeaf9faf8ef003c60065d/capsule_616x353.jpg?t=1798180121",
       "url": "https://store.steampowered.com/app/5608930/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5582350",
+      "name": "ALDERIC",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5582350/53975c4224a87b1ed6a389820f4965a7e3a9bf33/capsule_616x353.jpg?t=1798258750",
+      "url": "https://store.steampowered.com/app/5582350/",
       "source": "Steam featured categories"
     },
     {
@@ -1135,6 +1153,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5792360",
+      "name": "Don't Lowball My Art",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792360/5b83e26d91e1fc5dbefeb97898b5107332f3346f/capsule_616x353.jpg?t=1798285099",
+      "url": "https://store.steampowered.com/app/5792360/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5499710",
       "name": "Doodles Quiz Game",
       "status": "Released",
@@ -1378,6 +1405,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5309380",
+      "name": "Hidden Front",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309380/43161515e68d5bd755eaf76e6f4f863768002beb/capsule_616x353.jpg?t=1798302487",
+      "url": "https://store.steampowered.com/app/5309380/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5673950",
       "name": "Ho Ho Oh No!",
       "status": "Released",
@@ -1510,6 +1546,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5737360/f92da86c66099a5d757344fd55bea5a746b713a0/capsule_616x353.jpg?t=1798190236",
       "url": "https://store.steampowered.com/app/5737360/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5697060",
+      "name": "Life of Dotheg",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5697060/c241d70a7170e6f8b944e8700a7126244b1a0873/capsule_616x353.jpg?t=1798287884",
+      "url": "https://store.steampowered.com/app/5697060/",
       "source": "Steam featured categories"
     },
     {
@@ -1774,6 +1819,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5425390",
+      "name": "Nebula",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5425390/a43cc5e2cd6946c60a9eddef2f9a2cc51d8f539e/capsule_616x353.jpg?t=1798308215",
+      "url": "https://store.steampowered.com/app/5425390/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5484670",
       "name": "Needle In A Haystack Together",
       "status": "Released",
@@ -1798,6 +1852,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649130/7ba0068f6e1001bee2b75f9158776363684027bf/capsule_616x353.jpg?t=1798099462",
       "url": "https://store.steampowered.com/app/5649130/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5589210",
+      "name": "Nonogram Kingdom",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589210/970b2029e7d38e2ec27dfae0d8c94970d0f9b567/capsule_616x353.jpg?t=1798279704",
+      "url": "https://store.steampowered.com/app/5589210/",
       "source": "Steam featured categories"
     },
     {
@@ -1864,12 +1927,30 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5070490",
+      "name": "PhD Simulator",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5070490/43f1af501e84ec589307b1aa8b30c23bbb83daa9/capsule_616x353.jpg?t=1798284990",
+      "url": "https://store.steampowered.com/app/5070490/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4775510",
       "name": "Phemx",
       "status": "Released",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775510/a9ffdb764f8893e14e26228af9795dc4838756a4/capsule_616x353.jpg?t=1798288838",
       "url": "https://store.steampowered.com/app/4775510/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "2769870",
+      "name": "Pinch N Roll",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769870/cede56cd2b3b3b2b39cb129882fc84b32175e6a0/capsule_616x353.jpg?t=1798293796",
+      "url": "https://store.steampowered.com/app/2769870/",
       "source": "Steam featured categories"
     },
     {
@@ -2147,7 +2228,7 @@
       "name": "Shovel That Snow: Nordic Cleaner",
       "status": "Released",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/ebb4abdacc53b1f900a07fc4dec22fa3d7a21b01/capsule_616x353.jpg?t=1798282645",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/ebb4abdacc53b1f900a07fc4dec22fa3d7a21b01/capsule_616x353.jpg?t=1798313153",
       "url": "https://store.steampowered.com/app/5342180/",
       "source": "Steam featured categories"
     },
@@ -2608,6 +2689,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1189410/66a4f2f16cef6f80bc45cd99effbc32633a67f18/capsule_616x353.jpg?t=1798093016",
       "url": "https://store.steampowered.com/app/1189410/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "810340",
+      "name": "World of Islands",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/810340/306e9e72ae9d04831f12a678ef9b26ad753e3b24/capsule_616x353.jpg?t=1798307496",
+      "url": "https://store.steampowered.com/app/810340/",
       "source": "Steam featured categories"
     },
     {
