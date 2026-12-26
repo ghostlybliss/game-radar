@@ -19,6 +19,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5800290",
+      "name": "Astra Tactics",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5800290/9b61a15cc3c673f65048040968819eac6f2951e3/capsule_616x353.jpg?t=1797289685",
+      "url": "https://store.steampowered.com/app/5800290/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5707380",
       "name": "Australian Rules Football Manager 2027",
       "status": "Upcoming",
@@ -271,15 +280,6 @@
       "source": "Steam featured categories"
     },
     {
-      "id": "5066730",
-      "name": "Look Again",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066730/24edf8518f724fe85a98161a8c476604966b64ed/capsule_616x353.jpg?t=1797894699",
-      "url": "https://store.steampowered.com/app/5066730/",
-      "source": "Steam featured categories"
-    },
-    {
       "id": "5597080",
       "name": "Method in the Witchness: Lucis Quest",
       "status": "Upcoming",
@@ -433,15 +433,6 @@
       "source": "Steam featured categories"
     },
     {
-      "id": "5789790",
-      "name": "The Rite of Quellath",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789790/0905149704ab1375d20166b70f2fbfadd91dafc8/capsule_616x353.jpg?t=1797430751",
-      "url": "https://store.steampowered.com/app/5789790/",
-      "source": "Steam featured categories"
-    },
-    {
       "id": "4068830",
       "name": "Tiny Realms",
       "status": "Upcoming",
@@ -568,6 +559,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4740410",
+      "name": "A Game About Clicking A Rock",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4740410/fc399a481b31ae7e8b6bf9f44c6653475d929072/capsule_616x353.jpg?t=1798291434",
+      "url": "https://store.steampowered.com/app/4740410/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5518400",
       "name": "A Game About Digging For Worms",
       "status": "Released",
@@ -664,6 +664,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669440/316fd37e6ef4abcb902f0d98661f944c2096c170/capsule_616x353.jpg?t=1798127409",
       "url": "https://store.steampowered.com/app/5669440/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5278520",
+      "name": "ARUFA - The Blade of Fate",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5278520/6e950026c2b5970f64cc68995f873accae143b4e/capsule_616x353.jpg?t=1798281914",
+      "url": "https://store.steampowered.com/app/5278520/",
       "source": "Steam featured categories"
     },
     {
@@ -766,6 +775,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5673770",
+      "name": "Bloom Match",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673770/1a92a2dfffdd7bb8b9ff2a4034035d4228c32a59/capsule_616x353.jpg?t=1798278621",
+      "url": "https://store.steampowered.com/app/5673770/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5552760",
       "name": "BlueTunes",
       "status": "Released",
@@ -797,7 +815,7 @@
       "name": "BUBBA PEG SURVIVORS",
       "status": "Released",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519820/bea19893f2118a40ca9fc3015d0aec23f467d199/capsule_616x353.jpg?t=1798274035",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519820/bea19893f2118a40ca9fc3015d0aec23f467d199/capsule_616x353.jpg?t=1798298296",
       "url": "https://store.steampowered.com/app/5519820/",
       "source": "Steam featured categories"
     },
@@ -1081,6 +1099,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5772680",
+      "name": "Diecast Collector: Tidy Up",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772680/bc44be56a6210bb0140bf0085631c285810ed2d1/capsule_616x353.jpg?t=1798291906",
+      "url": "https://store.steampowered.com/app/5772680/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5788790",
       "name": "Dig Me Out",
       "status": "Released",
@@ -1261,6 +1288,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4337870",
+      "name": "FOED - Fantasy Of Everlasting Dream",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4337870/fb30495493c7086d5b1ed21c345cbff9573646db/capsule_616x353.jpg?t=1798293363",
+      "url": "https://store.steampowered.com/app/4337870/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4912320",
       "name": "Forturia: Trade Route Pioneers",
       "status": "Released",
@@ -1396,6 +1432,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5690530",
+      "name": "Jiggliest Jelly",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5690530/4cab189b93ff814a4a7f22e7a978ae2c73fbd8ff/capsule_616x353.jpg?t=1798287782",
+      "url": "https://store.steampowered.com/app/5690530/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4498810",
       "name": "Jingle Blocks",
       "status": "Released",
@@ -1510,6 +1555,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3888480/2c5fdb8f1d904e2caa10c733fe8388e9d597ba69/capsule_616x353.jpg?t=1798049764",
       "url": "https://store.steampowered.com/app/3888480/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5066730",
+      "name": "Look Again",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066730/24edf8518f724fe85a98161a8c476604966b64ed/capsule_616x353.jpg?t=1798292895",
+      "url": "https://store.steampowered.com/app/5066730/",
       "source": "Steam featured categories"
     },
     {
@@ -1636,6 +1690,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633730/25f1b2a5dea59b37bcf8332aea42139837e80d1b/capsule_616x353.jpg?t=1798249005",
       "url": "https://store.steampowered.com/app/5633730/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5737190",
+      "name": "MOTHERSHIP Defence",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5737190/f747b014d1a84df10acd3ab996b9517fd3573afc/capsule_616x353.jpg?t=1798274373",
+      "url": "https://store.steampowered.com/app/5737190/",
       "source": "Steam featured categories"
     },
     {
@@ -1801,12 +1864,30 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4775510",
+      "name": "Phemx",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4775510/a9ffdb764f8893e14e26228af9795dc4838756a4/capsule_616x353.jpg?t=1798288838",
+      "url": "https://store.steampowered.com/app/4775510/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5564920",
       "name": "Pocket Eden",
       "status": "Released",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564920/5234ca9580782274585f1d5f78642547b69ab158/capsule_616x353.jpg?t=1798063621",
       "url": "https://store.steampowered.com/app/5564920/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5772870",
+      "name": "Pocket Lives",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772870/1370d058756ff1601348f0b1733ea18e3c70c9f2/capsule_616x353.jpg?t=1798297446",
+      "url": "https://store.steampowered.com/app/5772870/",
       "source": "Steam featured categories"
     },
     {
@@ -2062,6 +2143,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5342180",
+      "name": "Shovel That Snow: Nordic Cleaner",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5342180/ebb4abdacc53b1f900a07fc4dec22fa3d7a21b01/capsule_616x353.jpg?t=1798282645",
+      "url": "https://store.steampowered.com/app/5342180/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5797700",
       "name": "Sigil Wright",
       "status": "Released",
@@ -2233,6 +2323,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5554130",
+      "name": "TACTICTOE",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5554130/d983c4dbf16b5f2eaf81a72fbd43347741fbb7cc/capsule_616x353.jpg?t=1798278765",
+      "url": "https://store.steampowered.com/app/5554130/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5707090",
       "name": "Techmak Classic Games",
       "status": "Released",
@@ -2359,6 +2458,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5789790",
+      "name": "The Rite of Quellath",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789790/0905149704ab1375d20166b70f2fbfadd91dafc8/capsule_616x353.jpg?t=1798282858",
+      "url": "https://store.steampowered.com/app/5789790/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5407410",
       "name": "The Third Day: Resurrected",
       "status": "Released",
@@ -2444,7 +2552,7 @@
       "name": "Trust Me, I'm a Builder",
       "status": "Released",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793640/883e50cb15692fb5e75e652527e9e649bd6e224d/capsule_616x353.jpg?t=1798272228",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793640/883e50cb15692fb5e75e652527e9e649bd6e224d/capsule_616x353.jpg?t=1798295408",
       "url": "https://store.steampowered.com/app/5793640/",
       "source": "Steam featured categories"
     },
@@ -2590,6 +2698,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4706370/aa5f9abcc64c20846e6d4dbeeda1207b5c894239/capsule_616x353.jpg?t=1798128732",
       "url": "https://store.steampowered.com/app/4706370/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "2520770",
+      "name": "骑士派对",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2520770/capsule_616x353.jpg?t=1798289599",
+      "url": "https://store.steampowered.com/app/2520770/",
       "source": "Steam featured categories"
     }
   ]
