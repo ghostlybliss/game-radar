@@ -217,6 +217,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5335700",
+      "name": "In a Deep Green Drop",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335700/6c6084d897d880b1178f9dfbe9c70f00abfb952f/capsule_616x353.jpg?t=1796488801",
+      "url": "https://store.steampowered.com/app/5335700/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5871310",
       "name": "Jigsaw Wonderhall Demo",
       "status": "Upcoming",
@@ -361,15 +370,6 @@
       "source": "Steam featured categories"
     },
     {
-      "id": "5429600",
-      "name": "Sea Adventure",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5429600/fddc8ee2d9a61b35fd82b2645dab452333c2993c/capsule_616x353.jpg?t=1798176131",
-      "url": "https://store.steampowered.com/app/5429600/",
-      "source": "Steam featured categories"
-    },
-    {
       "id": "5784190",
       "name": "Set the Beat!",
       "status": "Upcoming",
@@ -385,6 +385,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689520/d45d61210dc8c8faa7cf1f86730e0272553e531b/capsule_616x353.jpg?t=1796919984",
       "url": "https://store.steampowered.com/app/5689520/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5781860",
+      "name": "Shhh! Babanne's Junkyard",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/b5e8b6a18b67f4a0d7469e25654a064268f5a6ef/capsule_616x353.jpg?t=1798234270",
+      "url": "https://store.steampowered.com/app/5781860/",
       "source": "Steam featured categories"
     },
     {
@@ -448,15 +457,6 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4758540/9221be7c45ffd4d269397d739d1867c9c8887d20/capsule_616x353.jpg?t=1798189213",
       "url": "https://store.steampowered.com/app/4758540/",
-      "source": "Steam featured categories"
-    },
-    {
-      "id": "5631290",
-      "name": "Totally Qualified",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631290/2a42baa303d3174dc866b49a06a50437a477127d/capsule_616x353.jpg?t=1796254008",
-      "url": "https://store.steampowered.com/app/5631290/",
       "source": "Steam featured categories"
     },
     {
@@ -601,6 +601,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219870/6630f0939d98581c6040afd9d41a091fd3bae5c7/capsule_616x353.jpg?t=1798097741",
       "url": "https://store.steampowered.com/app/5219870/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4415430",
+      "name": "Achievement Atelier",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4415430/3f0af0b7737737639e250970bc4960728c64c9f4/capsule_616x353.jpg?t=1798250711",
+      "url": "https://store.steampowered.com/app/4415430/",
       "source": "Steam featured categories"
     },
     {
@@ -811,6 +820,24 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "3754310",
+      "name": "Cave Crawler: Volume 2",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3754310/4cdf69a3edfb020a45ea1115b8c53c6f18df6947/capsule_616x353.jpg?t=1798227814",
+      "url": "https://store.steampowered.com/app/3754310/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4939110",
+      "name": "Chaos Cinema",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4939110/a723c22cbaf7cffcea56b338803e7aec9ded057e/capsule_616x353.jpg?t=1798235503",
+      "url": "https://store.steampowered.com/app/4939110/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5665530",
       "name": "Cheating Maze",
       "status": "Released",
@@ -862,6 +889,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357660/df5843643863ae0f4e7de50bf80084cdcb2c110b/capsule_616x353.jpg?t=1798107071",
       "url": "https://store.steampowered.com/app/3357660/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5320030",
+      "name": "Cold Start",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5320030/945ee7161c0167eb1eec6a290ce7c2f984f2072f/capsule_616x353.jpg?t=1798235160",
+      "url": "https://store.steampowered.com/app/5320030/",
       "source": "Steam featured categories"
     },
     {
@@ -952,6 +988,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4600910/d62f9b77ccd4355b927817dc177ea6a20dc4bab6/capsule_616x353.jpg?t=1798135201",
       "url": "https://store.steampowered.com/app/4600910/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5552600",
+      "name": "Desktop Building Manager",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5552600/3bbf1ef9c466fa3b089a8a3d320bff7f36b4566d/capsule_616x353.jpg?t=1798213949",
+      "url": "https://store.steampowered.com/app/5552600/",
       "source": "Steam featured categories"
     },
     {
@@ -1099,6 +1144,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4356870",
+      "name": "ENTER NETAI",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356870/9e03dd7651f18ff7310509f6c9d1393edb1cd08e/capsule_616x353.jpg?t=1798239341",
+      "url": "https://store.steampowered.com/app/4356870/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4943900",
       "name": "Enter the Villain",
       "status": "Released",
@@ -1225,6 +1279,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5673730",
+      "name": "Hentai Age Forest",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673730/afb303ac4b7577024b5af55e6b73ef5925c2b111/capsule_616x353.jpg?t=1798242721",
+      "url": "https://store.steampowered.com/app/5673730/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5673950",
       "name": "Ho Ho Oh No!",
       "status": "Released",
@@ -1301,7 +1364,7 @@
       "name": "Kotatsu Cat",
       "status": "Released",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5530100/41280f8def6df91ffff32ea91e8616465e3398e8/capsule_616x353.jpg?t=1798217388",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5530100/41280f8def6df91ffff32ea91e8616465e3398e8/capsule_616x353.jpg?t=1798248137",
       "url": "https://store.steampowered.com/app/5530100/",
       "source": "Steam featured categories"
     },
@@ -1405,6 +1468,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5525850",
+      "name": "Lunar Legend",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5525850/10f6a140673e9350cfe6d3cb8c4da0f4fa7ff7ae/capsule_616x353.jpg?t=1798241966",
+      "url": "https://store.steampowered.com/app/5525850/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5770870",
       "name": "Makarov Engineering Suite",
       "status": "Released",
@@ -1420,6 +1492,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420820/a826af40f36d1eb6c6d939384f68aabeb5cb56d0/capsule_616x353.jpg?t=1798049235",
       "url": "https://store.steampowered.com/app/5420820/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5789620",
+      "name": "Micro Bench",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789620/e38f229a9fbdaf68145ba615f4467941cb8ea7b6/capsule_616x353.jpg?t=1798236119",
+      "url": "https://store.steampowered.com/app/5789620/",
       "source": "Steam featured categories"
     },
     {
@@ -1450,12 +1531,30 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5188910",
+      "name": "Mokkoji",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5188910/3a39c486c71373ae58620f11a703f4a2cb3eb150/capsule_616x353.jpg?t=1798243206",
+      "url": "https://store.steampowered.com/app/5188910/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "3354280",
       "name": "MonGirl Conquest",
       "status": "Released",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3354280/2f5b0fee42379ee85b15e4bcb1b0d6affa541a06/capsule_616x353.jpg?t=1798134554",
       "url": "https://store.steampowered.com/app/3354280/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5633730",
+      "name": "Montamon",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5633730/25f1b2a5dea59b37bcf8332aea42139837e80d1b/capsule_616x353.jpg?t=1798249005",
+      "url": "https://store.steampowered.com/app/5633730/",
       "source": "Steam featured categories"
     },
     {
@@ -1555,6 +1654,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649130/7ba0068f6e1001bee2b75f9158776363684027bf/capsule_616x353.jpg?t=1798099462",
       "url": "https://store.steampowered.com/app/5649130/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4810470",
+      "name": "Once Apond a Time",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810470/247eecafc6111a3048bc0f87b167ca78133ff3e2/capsule_616x353.jpg?t=1798242845",
+      "url": "https://store.steampowered.com/app/4810470/",
       "source": "Steam featured categories"
     },
     {
@@ -1780,6 +1888,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562400/a47ba358e926cf45cd520fa7763ccbda36661953/capsule_616x353.jpg?t=1798131743",
       "url": "https://store.steampowered.com/app/5562400/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5429600",
+      "name": "Sea Adventure",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5429600/fddc8ee2d9a61b35fd82b2645dab452333c2993c/capsule_616x353.jpg?t=1798236225",
+      "url": "https://store.steampowered.com/app/5429600/",
       "source": "Steam featured categories"
     },
     {
@@ -2089,6 +2206,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4849600",
+      "name": "The Rise Of The Slime King",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4849600/ea8ce43970b8ab488a9492e01dac6bb6311a56c7/capsule_616x353.jpg?t=1798239351",
+      "url": "https://store.steampowered.com/app/4849600/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5407410",
       "name": "The Third Day: Resurrected",
       "status": "Released",
@@ -2125,12 +2251,30 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5631290",
+      "name": "Totally Qualified",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631290/2a42baa303d3174dc866b49a06a50437a477127d/capsule_616x353.jpg?t=1798220230",
+      "url": "https://store.steampowered.com/app/5631290/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5579120",
       "name": "Tower Defense Arsenal",
       "status": "Released",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579120/41447765b3b40318581bdc04067e51309e707616/capsule_616x353.jpg?t=1798215167",
       "url": "https://store.steampowered.com/app/5579120/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5625470",
+      "name": "Train Keeper",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625470/615dc42ce42e94160d4709797fd2d50fcf4e6b0a/capsule_616x353.jpg?t=1798229629",
+      "url": "https://store.steampowered.com/app/5625470/",
       "source": "Steam featured categories"
     },
     {
