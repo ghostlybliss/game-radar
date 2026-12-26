@@ -91,30 +91,12 @@
       "source": "Steam featured categories"
     },
     {
-      "id": "4074240",
-      "name": "Combo Smith",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4074240/e4485ee1314da91a010894b09dcaef2038366b55/capsule_616x353.jpg?t=1797409012",
-      "url": "https://store.steampowered.com/app/4074240/",
-      "source": "Steam featured categories"
-    },
-    {
       "id": "5790320",
       "name": "Crytter Crawlers Demo",
       "status": "Upcoming",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5790320/1e985c42f687f3b55019c6387dff4ed0c0a400c5/capsule_616x353.jpg?t=1798132648",
       "url": "https://store.steampowered.com/app/5790320/",
-      "source": "Steam featured categories"
-    },
-    {
-      "id": "5783210",
-      "name": "Cursor Premier",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783210/4760b05e2b43a074c32014bcdcee6a5d16609486/capsule_616x353.jpg?t=1797046919",
-      "url": "https://store.steampowered.com/app/5783210/",
       "source": "Steam featured categories"
     },
     {
@@ -160,6 +142,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5374410/0e371a61ba648f9ff32050d327b90571bd178d35/capsule_616x353.jpg?t=1798074032",
       "url": "https://store.steampowered.com/app/5374410/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5674030",
+      "name": "Elsher",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5674030/2533b5211abf7af3440d4b038050e09c54325cdd/capsule_616x353.jpg?t=1797731914",
+      "url": "https://store.steampowered.com/app/5674030/",
       "source": "Steam featured categories"
     },
     {
@@ -235,15 +226,6 @@
       "source": "Steam featured categories"
     },
     {
-      "id": "4908860",
-      "name": "Kanade Escape",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908860/293e3a64db72f55ea02b0d134fc7a1d3dec55296/capsule_616x353.jpg?t=1797929326",
-      "url": "https://store.steampowered.com/app/4908860/",
-      "source": "Steam featured categories"
-    },
-    {
       "id": "5303230",
       "name": "Kingdom Puzzles",
       "status": "Upcoming",
@@ -316,6 +298,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5830580",
+      "name": "Mineral Zone Demo",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830580/0ed286f7c587c07150f45d9b503e64e7064e609b/capsule_616x353.jpg?t=1798135710",
+      "url": "https://store.steampowered.com/app/5830580/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5867140",
       "name": "NoBody Found Demo",
       "status": "Upcoming",
@@ -358,6 +349,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5634960/c101e28050e9506a72bdc8b53414160bff7f8116/capsule_616x353.jpg?t=1796793524",
       "url": "https://store.steampowered.com/app/5634960/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5795550",
+      "name": "Room 『   』",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795550/74891d72a63291be404ded8621fa1bd85208d9e8/capsule_616x353.jpg?t=1797298507",
+      "url": "https://store.steampowered.com/app/5795550/",
       "source": "Steam featured categories"
     },
     {
@@ -631,6 +631,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5234260",
+      "name": "Akami Karubi's Hectic Burger Shop",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5234260/93790accc102b34655a93144a7185ff6b9b28550/capsule_616x353.jpg?t=1798254111",
+      "url": "https://store.steampowered.com/app/5234260/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5608930",
       "name": "Alchemage Re",
       "status": "Released",
@@ -784,6 +793,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5519820",
+      "name": "BUBBA PEG SURVIVORS",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519820/bea19893f2118a40ca9fc3015d0aec23f467d199/capsule_616x353.jpg?t=1798274035",
+      "url": "https://store.steampowered.com/app/5519820/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5621850",
       "name": "Bubble Boom 2000",
       "status": "Released",
@@ -901,6 +919,24 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4074240",
+      "name": "Combo Smith",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4074240/e4485ee1314da91a010894b09dcaef2038366b55/capsule_616x353.jpg?t=1798257600",
+      "url": "https://store.steampowered.com/app/4074240/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "3686020",
+      "name": "Cozy Trails",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3686020/c221c91b14fcf4832f4d2b044e637e68c6f108cc/capsule_616x353.jpg?t=1798263763",
+      "url": "https://store.steampowered.com/app/3686020/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5525960",
       "name": "Crown & Claw",
       "status": "Released",
@@ -916,6 +952,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3586090/f55f774db06e061944df35fcf4a94137b9c64ab8/capsule_616x353.jpg?t=1798070458",
       "url": "https://store.steampowered.com/app/3586090/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5783210",
+      "name": "Cursor Premier",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783210/4760b05e2b43a074c32014bcdcee6a5d16609486/capsule_616x353.jpg?t=1798258379",
+      "url": "https://store.steampowered.com/app/5783210/",
       "source": "Steam featured categories"
     },
     {
@@ -1288,6 +1333,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5625270",
+      "name": "Hentai Clicker: Holly is streaming",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625270/ef68ac9f3dc79e92eedc2837a5f3454234b049e9/capsule_616x353.jpg?t=1798237939",
+      "url": "https://store.steampowered.com/app/5625270/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5673950",
       "name": "Ho Ho Oh No!",
       "status": "Released",
@@ -1324,6 +1378,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5443930",
+      "name": "Idle Dojo",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5443930/b11abaf42cb2f3d853234485ce369bf3b3799b54/capsule_616x353.jpg?t=1798259513",
+      "url": "https://store.steampowered.com/app/5443930/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5695160",
       "name": "IROMIZU: Pour & Paint",
       "status": "Released",
@@ -1357,6 +1420,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676970/22a4199fae210912bbc6aae351587ff7b33307ad/capsule_616x353.jpg?t=1798124448",
       "url": "https://store.steampowered.com/app/5676970/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4908860",
+      "name": "Kanade Escape",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908860/293e3a64db72f55ea02b0d134fc7a1d3dec55296/capsule_616x353.jpg?t=1798252170",
+      "url": "https://store.steampowered.com/app/4908860/",
       "source": "Steam featured categories"
     },
     {
@@ -1531,6 +1603,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5428300",
+      "name": "MOI",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5428300/855ee485172e7c2ab8a573ce013f7b04f3ebae42/capsule_616x353.jpg?t=1798260339",
+      "url": "https://store.steampowered.com/app/5428300/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5188910",
       "name": "Mokkoji",
       "status": "Released",
@@ -1699,6 +1780,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5704030/9526b3b135359e9983c421e99f34940769370a77/capsule_616x353.jpg?t=1798070828",
       "url": "https://store.steampowered.com/app/5704030/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5786040",
+      "name": "Pencilman Legend",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5786040/a8d288349b168fe0c0af33212b1420bfa20cb2b4/capsule_616x353.jpg?t=1798257404",
+      "url": "https://store.steampowered.com/app/5786040/",
       "source": "Steam featured categories"
     },
     {
@@ -1873,6 +1963,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5772990",
+      "name": "Salty Pop!",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5772990/f6106d1865d0339c984fb4f7049a3da47f48ca56/capsule_616x353.jpg?t=1798244355",
+      "url": "https://store.steampowered.com/app/5772990/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5771780",
       "name": "Santa's Plush Sorter",
       "status": "Released",
@@ -1999,6 +2098,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5672160",
+      "name": "Space Beans: Crystal Calamity",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672160/383b486a00158dbd483516e8fedb7941d1dbb755/capsule_616x353.jpg?t=1798253658",
+      "url": "https://store.steampowered.com/app/5672160/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4668830",
       "name": "SPACEL",
       "status": "Released",
@@ -2017,6 +2125,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5043970",
+      "name": "Splitbeat",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043970/101d88af68d0070d04743d099e6495cfb45f84f2/capsule_616x353.jpg?t=1798258517",
+      "url": "https://store.steampowered.com/app/5043970/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5400200",
       "name": "Spring Breeze Shokudo",
       "status": "Released",
@@ -2032,6 +2149,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5535980/7b8a88ed3b037aa252c370b3d466874e70869233/capsule_616x353.jpg?t=1798072607",
       "url": "https://store.steampowered.com/app/5535980/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "3625250",
+      "name": "Square Off",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3625250/283e0a0c2ee2eeec6f7b2bd9e18aab4840e08c4c/capsule_616x353.jpg?t=1798270639",
+      "url": "https://store.steampowered.com/app/3625250/",
       "source": "Steam featured categories"
     },
     {
@@ -2077,6 +2203,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4725420/cfb7a13519b948d84e5c967cc26d2cfd2f2ebc02/capsule_616x353.jpg?t=1798106368",
       "url": "https://store.steampowered.com/app/4725420/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5178860",
+      "name": "Super Monster Tag",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5178860/e7e28b14904fdfc19481a467a6fe31271a5c39ca/capsule_616x353.jpg?t=1798237083",
+      "url": "https://store.steampowered.com/app/5178860/",
       "source": "Steam featured categories"
     },
     {
@@ -2197,6 +2332,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4598920",
+      "name": "The Pyroxene Ages",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4598920/a6f587bae8b794b42e6a0534e2af62b3700c49d2/capsule_616x353.jpg?t=1798250015",
+      "url": "https://store.steampowered.com/app/4598920/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4669140",
       "name": "The Real Guest",
       "status": "Released",
@@ -2293,6 +2437,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5690770/d6afb89efaff4c50e3560c7837d33b63bf3dfbd0/capsule_616x353.jpg?t=1798067592",
       "url": "https://store.steampowered.com/app/5690770/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5793640",
+      "name": "Trust Me, I'm a Builder",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793640/883e50cb15692fb5e75e652527e9e649bd6e224d/capsule_616x353.jpg?t=1798272228",
+      "url": "https://store.steampowered.com/app/5793640/",
       "source": "Steam featured categories"
     },
     {
