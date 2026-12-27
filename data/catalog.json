@@ -10,6 +10,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5850630",
+      "name": "Alpha Strike",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5850630/443e100838af1e8dedfdc9fbe3be0118243ef3fc/capsule_616x353.jpg?t=1798354069",
+      "url": "https://store.steampowered.com/app/5850630/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5794040",
       "name": "ART NOIRE: Valentine",
       "status": "Upcoming",
@@ -194,7 +203,7 @@
       "name": "Grind With Your Friends",
       "status": "Upcoming",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/c26dfb007e89201c94920699eca81aae34d3642e/capsule_616x353.jpg?t=1798332204",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/c26dfb007e89201c94920699eca81aae34d3642e/capsule_616x353.jpg?t=1798351667",
       "url": "https://store.steampowered.com/app/5460950/",
       "source": "Steam featured categories"
     },
@@ -241,6 +250,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5303230/13179d421615e8e4f693d1dc435a1a9be779486b/capsule_616x353.jpg?t=1798076067",
       "url": "https://store.steampowered.com/app/5303230/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5166720",
+      "name": "Kofu Railway",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5166720/89ced94ac858626d0b434a422087b079fa69f1d5/capsule_616x353.jpg?t=1798355496",
+      "url": "https://store.steampowered.com/app/5166720/",
       "source": "Steam featured categories"
     },
     {
@@ -982,6 +1000,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5614050",
+      "name": "Conveni",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614050/378aac6bdea3c9ebc8edd70737224eef5b062748/capsule_616x353.jpg?t=1798339550",
+      "url": "https://store.steampowered.com/app/5614050/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "3686020",
       "name": "Cozy Trails",
       "status": "Released",
@@ -1279,6 +1306,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5109620",
+      "name": "Esports Dynasty Manager",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5109620/aec0e9f549fe890ad1dffe1c17f123fccfc0d65b/capsule_616x353.jpg?t=1798332169",
+      "url": "https://store.steampowered.com/app/5109620/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4730460",
       "name": "Eternal Debt: Hatch and Gun",
       "status": "Released",
@@ -1384,6 +1420,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664190/e86b4294f9d22ca46c574993a06cb53e09431fa2/capsule_616x353.jpg?t=1798157079",
       "url": "https://store.steampowered.com/app/5664190/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5647400",
+      "name": "Glitch: Living Patch",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5647400/11be05c5cd6c39af153f314f2274a4cbe1579a05/capsule_616x353.jpg?t=1798358447",
+      "url": "https://store.steampowered.com/app/5647400/",
       "source": "Steam featured categories"
     },
     {
@@ -2620,6 +2665,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5445570",
+      "name": "The Hardest Game Ever",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5445570/dbd2100cf22c244689e4a248277c3f6adce7ab7a/capsule_616x353.jpg?t=1798353959",
+      "url": "https://store.steampowered.com/app/5445570/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5416430",
       "name": "The Hero's Legacy",
       "status": "Released",
@@ -2782,6 +2836,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5795260",
+      "name": "Unknit This Island!",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795260/316c16c6f2841006abb80db13f267253f6ba4253/capsule_616x353.jpg?t=1798358520",
+      "url": "https://store.steampowered.com/app/5795260/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4438840",
       "name": "Upadillo",
       "status": "Released",
@@ -2795,7 +2858,7 @@
       "name": "Vector Siege",
       "status": "Released",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807630/2cb0fe26d1f52ff8c4db8c8163aec07be4ee1956/capsule_616x353.jpg?t=1798320424",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807630/2cb0fe26d1f52ff8c4db8c8163aec07be4ee1956/capsule_616x353.jpg?t=1798327850",
       "url": "https://store.steampowered.com/app/5807630/",
       "source": "Steam featured categories"
     },
