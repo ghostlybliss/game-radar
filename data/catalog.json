@@ -203,7 +203,7 @@
       "name": "Grind With Your Friends",
       "status": "Upcoming",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/c26dfb007e89201c94920699eca81aae34d3642e/capsule_616x353.jpg?t=1798351667",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/c26dfb007e89201c94920699eca81aae34d3642e/capsule_616x353.jpg?t=1798386837",
       "url": "https://store.steampowered.com/app/5460950/",
       "source": "Steam featured categories"
     },
@@ -694,6 +694,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5699470",
+      "name": "Animal Folk",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5699470/372f536202c5f92aff26f742408e1365b64d403c/capsule_616x353.jpg?t=1798382780",
+      "url": "https://store.steampowered.com/app/5699470/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5669440",
       "name": "Antwork",
       "status": "Released",
@@ -901,6 +910,24 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5222520",
+      "name": "Burrito Aftermath",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222520/88f2813f647f2535a8d3958b99192e4cf11df832/capsule_616x353.jpg?t=1798379849",
+      "url": "https://store.steampowered.com/app/5222520/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5337400",
+      "name": "Cake Watch",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5337400/e7cb46dc21f3d8226a2c06904945bb554be81d7e/capsule_616x353.jpg?t=1798378927",
+      "url": "https://store.steampowered.com/app/5337400/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4906950",
       "name": "Can't Escape It",
       "status": "Released",
@@ -1078,6 +1105,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741510/c66518a9ee2b9a1b00b319a1fbbe7eac438811e9/capsule_616x353.jpg?t=1798160771",
       "url": "https://store.steampowered.com/app/4741510/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5732400",
+      "name": "Dead Friendly",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5732400/cc119bd9d4a4c998ed68cfaf88a9217aef586aa2/capsule_616x353.jpg?t=1798384737",
+      "url": "https://store.steampowered.com/app/5732400/",
       "source": "Steam featured categories"
     },
     {
@@ -1468,6 +1504,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "3613050",
+      "name": "Gravebound",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3613050/bcb6004a4e7712ba9080cad59a19f2c434ebd75e/capsule_616x353.jpg?t=1798378013",
+      "url": "https://store.steampowered.com/app/3613050/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5673730",
       "name": "Hentai Age Forest",
       "status": "Released",
@@ -1492,6 +1537,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5309380/43161515e68d5bd755eaf76e6f4f863768002beb/capsule_616x353.jpg?t=1798302487",
       "url": "https://store.steampowered.com/app/5309380/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "3662260",
+      "name": "High Tide",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3662260/2b28f214f7b3b3c8d02410be46b02eb9051fdd55/capsule_616x353.jpg?t=1798381732",
+      "url": "https://store.steampowered.com/app/3662260/",
       "source": "Steam featured categories"
     },
     {
@@ -1945,6 +1999,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5811120",
+      "name": "NEONOVA Puzzle: Yellow",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811120/b888d159fd260913b164a8be49d83c2acf157c7d/capsule_616x353.jpg?t=1798358453",
+      "url": "https://store.steampowered.com/app/5811120/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5649130",
       "name": "No Questions Asked? As If!",
       "status": "Released",
@@ -2017,6 +2080,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4812600",
+      "name": "Pawns into the Dark",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4812600/bd4d39bc60b8c48caae3d688305e87a168880018/capsule_616x353.jpg?t=1798385589",
+      "url": "https://store.steampowered.com/app/4812600/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5786040",
       "name": "Pencilman Legend",
       "status": "Released",
@@ -2059,6 +2131,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769870/cede56cd2b3b3b2b39cb129882fc84b32175e6a0/capsule_616x353.jpg?t=1798293796",
       "url": "https://store.steampowered.com/app/2769870/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5615890",
+      "name": "Pinsolvent",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615890/32f46610e7177bafdc57060bbb3d64363bb0db91/capsule_616x353.jpg?t=1798366847",
+      "url": "https://store.steampowered.com/app/5615890/",
       "source": "Steam featured categories"
     },
     {
@@ -2530,6 +2611,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5023050",
+      "name": "SUMMIT",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5023050/0ae2d84178e934bed9c9cff91d9e1d525adf6129/capsule_616x353.jpg?t=1798362837",
+      "url": "https://store.steampowered.com/app/5023050/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5672650",
       "name": "Summit's Wrong",
       "status": "Released",
@@ -2950,6 +3040,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430090/5554dd9d89e9a0eb2175310d889f0fe511c4674f/capsule_616x353.jpg?t=1798128683",
       "url": "https://store.steampowered.com/app/5430090/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "3791760",
+      "name": "Your Fox Wife",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3791760/2870217e22d8fa8de324c71e133a542ee6825cbe/capsule_616x353.jpg?t=1798378580",
+      "url": "https://store.steampowered.com/app/3791760/",
       "source": "Steam featured categories"
     },
     {
