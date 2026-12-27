@@ -194,7 +194,7 @@
       "name": "Grind With Your Friends",
       "status": "Upcoming",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/c26dfb007e89201c94920699eca81aae34d3642e/capsule_616x353.jpg?t=1798309742",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/c26dfb007e89201c94920699eca81aae34d3642e/capsule_616x353.jpg?t=1798332204",
       "url": "https://store.steampowered.com/app/5460950/",
       "source": "Steam featured categories"
     },
@@ -824,7 +824,7 @@
       "name": "Boom and Bust: A Minister's Dilemma",
       "status": "Released",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/87cff20542ccec0ccf0de9621196e2ee0cfa3445/capsule_616x353.jpg?t=1798317030",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/87cff20542ccec0ccf0de9621196e2ee0cfa3445/capsule_616x353.jpg?t=1798329336",
       "url": "https://store.steampowered.com/app/5783200/",
       "source": "Steam featured categories"
     },
@@ -1492,6 +1492,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5443930/b11abaf42cb2f3d853234485ce369bf3b3799b54/capsule_616x353.jpg?t=1798259513",
       "url": "https://store.steampowered.com/app/5443930/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5606800",
+      "name": "Improper Ideology, Proper Affair",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606800/e3543f850c6c206f8dd93fec4162eada461d51b3/capsule_616x353.jpg?t=1798309049",
+      "url": "https://store.steampowered.com/app/5606800/",
       "source": "Steam featured categories"
     },
     {
@@ -2341,6 +2350,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5607980",
+      "name": "Slender Baddie",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607980/f76a260138523834505f89134585500de781badf/capsule_616x353.jpg?t=1798323015",
+      "url": "https://store.steampowered.com/app/5607980/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5675690",
       "name": "Solarflare - Decks of Destiny",
       "status": "Released",
@@ -2383,6 +2401,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615030/0c109e695bc91ba8b86897552700638902d3b147/capsule_616x353.jpg?t=1798144902",
       "url": "https://store.steampowered.com/app/5615030/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "3127090",
+      "name": "SphereFront",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3127090/e036136fdf34dbdd5f8556cf2baea298da1361ad/capsule_616x353.jpg?t=1798332394",
+      "url": "https://store.steampowered.com/app/3127090/",
       "source": "Steam featured categories"
     },
     {
@@ -2948,7 +2975,7 @@
       "name": "핵심간호술기 시뮬레이터 (CNSS)",
       "status": "Released",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615040/797b678c07af70a135a19380d8001e9bc5b377e1/capsule_616x353.jpg?t=1798310904",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615040/797b678c07af70a135a19380d8001e9bc5b377e1/capsule_616x353.jpg?t=1798333067",
       "url": "https://store.steampowered.com/app/5615040/",
       "source": "Steam featured categories"
     }
