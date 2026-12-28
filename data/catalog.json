@@ -64,6 +64,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5783710",
+      "name": "Borrowed Glow",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783710/592c555b5e08d083df12634f610dca425dc3b1a3/capsule_616x353.jpg?t=1798422433",
+      "url": "https://store.steampowered.com/app/5783710/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4466430",
       "name": "Caspian's Quest",
       "status": "Upcoming",
@@ -181,15 +190,6 @@
       "source": "Steam featured categories"
     },
     {
-      "id": "5282060",
-      "name": "Fashion Mall Story",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282060/d45664ea022e22f559fde68a6b9e35e989bc43e4/capsule_616x353.jpg?t=1797222394",
-      "url": "https://store.steampowered.com/app/5282060/",
-      "source": "Steam featured categories"
-    },
-    {
       "id": "5776790",
       "name": "FlashBoss - Persian Pareto 1",
       "status": "Upcoming",
@@ -205,6 +205,24 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5776800/f2177167d738fd0d3e05f1999bc557db8fc54cad/capsule_616x353.jpg?t=1797930821",
       "url": "https://store.steampowered.com/app/5776800/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5813910",
+      "name": "FOLDEAD Demo",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5813910/117ead259f1643fb4866cbe2fa374043a8d0bc0a/capsule_616x353.jpg?t=1797547881",
+      "url": "https://store.steampowered.com/app/5813910/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5843550",
+      "name": "Frostline: Rescue Train",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843550/c6f8845da7fcb362eeb7da78b2dbb26c994374cf/capsule_616x353.jpg?t=1797956625",
+      "url": "https://store.steampowered.com/app/5843550/",
       "source": "Steam featured categories"
     },
     {
@@ -289,15 +307,6 @@
       "source": "Steam featured categories"
     },
     {
-      "id": "5793540",
-      "name": "LiangYu",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793540/30b0206529980d6f4209ac4ecafc6f9a336b6ea3/capsule_616x353.jpg?t=1797130423",
-      "url": "https://store.steampowered.com/app/5793540/",
-      "source": "Steam featured categories"
-    },
-    {
       "id": "5888800",
       "name": "LingoCrew - Maimai, Let’s Go Fishing!",
       "status": "Upcoming",
@@ -313,6 +322,24 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5836440/4b2778cc071bfecdf3c37a342a1285fb55129d90/capsule_616x353.jpg?t=1798189648",
       "url": "https://store.steampowered.com/app/5836440/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5842800",
+      "name": "MasonsHaven Demo",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5842800/97042678a0b8a4e401472d752e5d857b202e3bf9/capsule_616x353.jpg?t=1797997240",
+      "url": "https://store.steampowered.com/app/5842800/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5659320",
+      "name": "Mental Breakdown Simulator",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659320/a37eb50ce2c0bbf156b2cafc8bccff5f536c8075/capsule_616x353.jpg?t=1798020572",
+      "url": "https://store.steampowered.com/app/5659320/",
       "source": "Steam featured categories"
     },
     {
@@ -379,6 +406,33 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5659030",
+      "name": "Pay in Kind",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659030/3be6c94ac359e804f4ce40f02dadfb0432da21e4/capsule_616x353.jpg?t=1798439817",
+      "url": "https://store.steampowered.com/app/5659030/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5128970",
+      "name": "PineCut",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5128970/ed69273c9d7f8624a25d31c345c5cb4a5d5ac51a/capsule_616x353.jpg?t=1798347127",
+      "url": "https://store.steampowered.com/app/5128970/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5084690",
+      "name": "PixPipeline",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084690/4b0ee31906c9efe4aebe3e238a2b9941ed1c2421/capsule_616x353.jpg?t=1798369642",
+      "url": "https://store.steampowered.com/app/5084690/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5634960",
       "name": "Quiz Party Together",
       "status": "Upcoming",
@@ -394,6 +448,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3954480/3b62a81f8bdd7b66ef6f71070ec35f4fb36d99d3/capsule_616x353.jpg?t=1797346056",
       "url": "https://store.steampowered.com/app/3954480/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5809290",
+      "name": "Rob a Dragon Demo",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5809290/a04f83bf3a3018881862b66af2bc0234c2e5427d/capsule_616x353.jpg?t=1798418420",
+      "url": "https://store.steampowered.com/app/5809290/",
       "source": "Steam featured categories"
     },
     {
@@ -439,15 +502,6 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5689520/d45d61210dc8c8faa7cf1f86730e0272553e531b/capsule_616x353.jpg?t=1796919984",
       "url": "https://store.steampowered.com/app/5689520/",
-      "source": "Steam featured categories"
-    },
-    {
-      "id": "5781860",
-      "name": "Shhh! Babanne's Junkyard",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/b5e8b6a18b67f4a0d7469e25654a064268f5a6ef/capsule_616x353.jpg?t=1798315531",
-      "url": "https://store.steampowered.com/app/5781860/",
       "source": "Steam featured categories"
     },
     {
@@ -559,6 +613,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5653360",
+      "name": "Whity Falls",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5653360/e7e5a4d37dd08f7d1652612151106806bbc25cbf/capsule_616x353.jpg?t=1797534107",
+      "url": "https://store.steampowered.com/app/5653360/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5000120",
       "name": "Window Sitters",
       "status": "Upcoming",
@@ -583,15 +646,6 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796660/58cc619000dabc75a6bd8eacf3928b4f0bfcc07a/capsule_616x353.jpg?t=1798189594",
       "url": "https://store.steampowered.com/app/5796660/",
-      "source": "Steam featured categories"
-    },
-    {
-      "id": "5659210",
-      "name": "国序总署：调查部",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659210/ade54e23ade1ce99f449d5735b90c608c176bb85/capsule_616x353.jpg?t=1797995426",
-      "url": "https://store.steampowered.com/app/5659210/",
       "source": "Steam featured categories"
     },
     {
@@ -955,6 +1009,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "3661680",
+      "name": "Brink of Broken",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3661680/e44658d5a98d7230d058a3c66cd114ec7568e5b3/capsule_616x353.jpg?t=1798434011",
+      "url": "https://store.steampowered.com/app/3661680/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5519820",
       "name": "BUBBA PEG SURVIVORS",
       "status": "Released",
@@ -979,6 +1042,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046600/2436ac6c385d651626db2c8ad2243af8e557cb03/capsule_616x353.jpg?t=1798176574",
       "url": "https://store.steampowered.com/app/5046600/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5774210",
+      "name": "Burn Rate",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5774210/3ae2974d667fd284fd49dc22929d818958e8931d/capsule_616x353.jpg?t=1798422893",
+      "url": "https://store.steampowered.com/app/5774210/",
       "source": "Steam featured categories"
     },
     {
@@ -1054,6 +1126,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5143690",
+      "name": "Chemistry Lab",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5143690/2db4ed793459b04459b677c4a3b5d34bf30e75dd/capsule_616x353.jpg?t=1798410086",
+      "url": "https://store.steampowered.com/app/5143690/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5630570",
       "name": "Cherry — A Desktop Cat",
       "status": "Released",
@@ -1105,6 +1186,24 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793120/75ef2a505368690ec0e9944c8453e4671979505a/capsule_616x353.jpg?t=1798414033",
       "url": "https://store.steampowered.com/app/5793120/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5704650",
+      "name": "Cloud Town: AI Data Center Tycoon",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5704650/d9fffdf53ab7095d2b272139b0f43a57677b8ab4/capsule_616x353.jpg?t=1798422069",
+      "url": "https://store.steampowered.com/app/5704650/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5532160",
+      "name": "Coalescence",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532160/43ef790dafb6b365078a664f60a761995b2ac510/capsule_616x353.jpg?t=1798434101",
+      "url": "https://store.steampowered.com/app/5532160/",
       "source": "Steam featured categories"
     },
     {
@@ -1204,6 +1303,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741510/c66518a9ee2b9a1b00b319a1fbbe7eac438811e9/capsule_616x353.jpg?t=1798160771",
       "url": "https://store.steampowered.com/app/4741510/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "3222720",
+      "name": "Dawn of the Abyss",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3222720/7632e32e2e96bd2865da9cee38cd4df6a86a9d4c/capsule_616x353.jpg?t=1798426757",
+      "url": "https://store.steampowered.com/app/3222720/",
       "source": "Steam featured categories"
     },
     {
@@ -1312,6 +1420,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788790/b72df347ac6ba69b30d5ded87956dc41a7bda816/capsule_616x353.jpg?t=1798194989",
       "url": "https://store.steampowered.com/app/5788790/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5672210",
+      "name": "Dig Through a Mountain",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672210/94cce1f2a847c5ad1df0ec958f542f9c76c3ba21/capsule_616x353.jpg?t=1798442401",
+      "url": "https://store.steampowered.com/app/5672210/",
       "source": "Steam featured categories"
     },
     {
@@ -1474,6 +1591,24 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5184500/80684aec70b3cc071e4269de04d92c84eabc0515/capsule_616x353.jpg?t=1798074214",
       "url": "https://store.steampowered.com/app/5184500/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5282060",
+      "name": "Fashion Mall Story",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282060/d45664ea022e22f559fde68a6b9e35e989bc43e4/capsule_616x353.jpg?t=1798426546",
+      "url": "https://store.steampowered.com/app/5282060/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5764780",
+      "name": "Fearground: Monster Carnival Tycoon",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5764780/504e332fd5c63da849d5e918a935a4e6127313f3/capsule_616x353.jpg?t=1798415991",
+      "url": "https://store.steampowered.com/app/5764780/",
       "source": "Steam featured categories"
     },
     {
@@ -1783,6 +1918,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5053590",
+      "name": "It's Just a Rescue, Bro! — Idle Hell RPG",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053590/d53db1afca6660f50921ce0842a7edf7c3ca0c1e/capsule_616x353.jpg?t=1798420756",
+      "url": "https://store.steampowered.com/app/5053590/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5690530",
       "name": "Jiggliest Jelly",
       "status": "Released",
@@ -1852,6 +1996,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5779910/b006490484f07afb842e204bae9ef443933ecf13/capsule_616x353.jpg?t=1798194932",
       "url": "https://store.steampowered.com/app/5779910/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5793540",
+      "name": "LiangYu",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793540/30b0206529980d6f4209ac4ecafc6f9a336b6ea3/capsule_616x353.jpg?t=1798429713",
+      "url": "https://store.steampowered.com/app/5793540/",
       "source": "Steam featured categories"
     },
     {
@@ -2233,6 +2386,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4703140",
+      "name": "Orbit Crisis",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4703140/e10523f8423a686483ef43ff460345c377794dbb/capsule_616x353.jpg?t=1798442031",
+      "url": "https://store.steampowered.com/app/4703140/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5039610",
       "name": "Paper Bride 8 Tree of Myriadborn",
       "status": "Released",
@@ -2320,6 +2482,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615890/32f46610e7177bafdc57060bbb3d64363bb0db91/capsule_616x353.jpg?t=1798366847",
       "url": "https://store.steampowered.com/app/5615890/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5790190",
+      "name": "Planetarium",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5790190/218ff858e61ef0b6e7651225b007ed7a6ecf75d6/capsule_616x353.jpg?t=1798390322",
+      "url": "https://store.steampowered.com/app/5790190/",
       "source": "Steam featured categories"
     },
     {
@@ -2638,6 +2809,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5781860",
+      "name": "Shhh! Babanne's Junkyard",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/b5e8b6a18b67f4a0d7469e25654a064268f5a6ef/capsule_616x353.jpg?t=1798413506",
+      "url": "https://store.steampowered.com/app/5781860/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "3171930",
       "name": "SHOJING",
       "status": "Released",
@@ -2903,7 +3083,7 @@
       "name": "Taxi: On Duty – A Taxi Simulator",
       "status": "Released",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556410/f65adf31de88428650fcd7e1d528c7966f1844ed/capsule_616x353.jpg?t=1798404766",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556410/f65adf31de88428650fcd7e1d528c7966f1844ed/capsule_616x353.jpg?t=1798427511",
       "url": "https://store.steampowered.com/app/5556410/",
       "source": "Steam featured categories"
     },
@@ -3367,6 +3547,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5659210",
+      "name": "国序总署：调查部",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659210/ade54e23ade1ce99f449d5735b90c608c176bb85/capsule_616x353.jpg?t=1798424622",
+      "url": "https://store.steampowered.com/app/5659210/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5797990",
       "name": "展界奇旅 - Unfold The Cubic Realms",
       "status": "Released",
@@ -3403,12 +3592,30 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5684770",
+      "name": "雀力トレーナー",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5684770/82d17ca2b27d8276dfa8be193c9e3f9a64ec2736/capsule_616x353.jpg?t=1798419303",
+      "url": "https://store.steampowered.com/app/5684770/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "2520770",
       "name": "骑士派对",
       "status": "Released",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2520770/capsule_616x353.jpg?t=1798289599",
       "url": "https://store.steampowered.com/app/2520770/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5673570",
+      "name": "이과의 문과침공",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673570/186f5346c902ae21d9bbd6bc84d8f3af5b412601/capsule_616x353.jpg?t=1798412442",
+      "url": "https://store.steampowered.com/app/5673570/",
       "source": "Steam featured categories"
     },
     {
