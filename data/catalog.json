@@ -181,6 +181,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5282060",
+      "name": "Fashion Mall Story",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5282060/d45664ea022e22f559fde68a6b9e35e989bc43e4/capsule_616x353.jpg?t=1797222394",
+      "url": "https://store.steampowered.com/app/5282060/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5776790",
       "name": "FlashBoss - Persian Pareto 1",
       "status": "Upcoming",
@@ -199,15 +208,6 @@
       "source": "Steam featured categories"
     },
     {
-      "id": "5460950",
-      "name": "Grind With Your Friends",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/c26dfb007e89201c94920699eca81aae34d3642e/capsule_616x353.jpg?t=1798386837",
-      "url": "https://store.steampowered.com/app/5460950/",
-      "source": "Steam featured categories"
-    },
-    {
       "id": "5538960",
       "name": "Han River Swan Boats Demo",
       "status": "Upcoming",
@@ -223,6 +223,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5512620/bdea1063cf16970667e8325ddf81ea0aecea034d/capsule_616x353.jpg?t=1793746980",
       "url": "https://store.steampowered.com/app/5512620/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5794200",
+      "name": "Horde Rider",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5794200/e3b25c1e48a3c92ddd7726a2a8ae370791d951fb/capsule_616x353.jpg?t=1798199222",
+      "url": "https://store.steampowered.com/app/5794200/",
       "source": "Steam featured categories"
     },
     {
@@ -277,6 +286,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3875930/a49e30875040ffe9b54922ef4d4d3fe4b83a55e4/capsule_616x353.jpg?t=1797462960",
       "url": "https://store.steampowered.com/app/3875930/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5793540",
+      "name": "LiangYu",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793540/30b0206529980d6f4209ac4ecafc6f9a336b6ea3/capsule_616x353.jpg?t=1797130423",
+      "url": "https://store.steampowered.com/app/5793540/",
       "source": "Steam featured categories"
     },
     {
@@ -370,6 +388,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "3954480",
+      "name": "Refund Simulator",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3954480/3b62a81f8bdd7b66ef6f71070ec35f4fb36d99d3/capsule_616x353.jpg?t=1797346056",
+      "url": "https://store.steampowered.com/app/3954480/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5795550",
       "name": "Room 『   』",
       "status": "Upcoming",
@@ -385,6 +412,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711980/16262c5298798927c996de628f9c933de9779bf6/capsule_616x353.jpg?t=1796932237",
       "url": "https://store.steampowered.com/app/5711980/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5954130",
+      "name": "Scrap to Rocket Demo",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5954130/df2a5128549879692d70e9a1b59f902b6a0cd2a4/capsule_616x353.jpg?t=1798073212",
+      "url": "https://store.steampowered.com/app/5954130/",
       "source": "Steam featured categories"
     },
     {
@@ -505,6 +541,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5575500",
+      "name": "Warship Arsenal",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575500/0e660ce6948dc352380142711552e40043df26a8/capsule_616x353.jpg?t=1798396029",
+      "url": "https://store.steampowered.com/app/5575500/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5578110",
       "name": "Waterscape Atlas",
       "status": "Upcoming",
@@ -541,12 +586,30 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5659210",
+      "name": "国序总署：调查部",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659210/ade54e23ade1ce99f449d5735b90c608c176bb85/capsule_616x353.jpg?t=1797995426",
+      "url": "https://store.steampowered.com/app/5659210/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5899660",
       "name": "小夜怪奇物语追加肉鸽模式：百夜异闻",
       "status": "Upcoming",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5899660/c9002ff714b9b40a675cb4f6c552046ee380c79d/capsule_616x353.jpg?t=1797906811",
       "url": "https://store.steampowered.com/app/5899660/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5884760",
+      "name": "微光大胃口",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5884760/da16e1c32502c502628f2e8a21da4b8163d51c4c/capsule_616x353.jpg?t=1798196728",
+      "url": "https://store.steampowered.com/app/5884760/",
       "source": "Steam featured categories"
     },
     {
@@ -1033,6 +1096,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357660/df5843643863ae0f4e7de50bf80084cdcb2c110b/capsule_616x353.jpg?t=1798107071",
       "url": "https://store.steampowered.com/app/3357660/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5793120",
+      "name": "Clone Duel",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5793120/75ef2a505368690ec0e9944c8453e4671979505a/capsule_616x353.jpg?t=1798414033",
+      "url": "https://store.steampowered.com/app/5793120/",
       "source": "Steam featured categories"
     },
     {
@@ -1582,6 +1654,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3613050/bcb6004a4e7712ba9080cad59a19f2c434ebd75e/capsule_616x353.jpg?t=1798378013",
       "url": "https://store.steampowered.com/app/3613050/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5460950",
+      "name": "Grind With Your Friends",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460950/c26dfb007e89201c94920699eca81aae34d3642e/capsule_616x353.jpg?t=1798406429",
+      "url": "https://store.steampowered.com/app/5460950/",
       "source": "Steam featured categories"
     },
     {
@@ -2332,6 +2413,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5568970",
+      "name": "Quiet Stacks",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568970/829677cff243b37c33996ca988f79bc59146fccc/capsule_616x353.jpg?t=1798394508",
+      "url": "https://store.steampowered.com/app/5568970/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4942440",
       "name": "RAIDEN FIGHTERS JET REMIX",
       "status": "Released",
@@ -2356,6 +2446,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942400/8045f6b362db0ff3649e747319ea8358bcb84656/capsule_616x353.jpg?t=1798116603",
       "url": "https://store.steampowered.com/app/4942400/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "2836310",
+      "name": "Refrega",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2836310/1141bce4b2dec40c8cfcc852a9e210fb0d5db5ca/capsule_616x353.jpg?t=1798400367",
+      "url": "https://store.steampowered.com/app/2836310/",
       "source": "Steam featured categories"
     },
     {
@@ -2797,6 +2896,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5554130/d983c4dbf16b5f2eaf81a72fbd43347741fbb7cc/capsule_616x353.jpg?t=1798278765",
       "url": "https://store.steampowered.com/app/5554130/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5556410",
+      "name": "Taxi: On Duty – A Taxi Simulator",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5556410/f65adf31de88428650fcd7e1d528c7966f1844ed/capsule_616x353.jpg?t=1798404766",
+      "url": "https://store.steampowered.com/app/5556410/",
       "source": "Steam featured categories"
     },
     {
