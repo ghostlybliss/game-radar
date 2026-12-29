@@ -55,6 +55,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5695780",
+      "name": "Backrooms Demo",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695780/d6d081b1fd336bbf044c955f67d14806a5589ffe/capsule_616x353.jpg?t=1797043731",
+      "url": "https://store.steampowered.com/app/5695780/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5719610",
       "name": "Battle Hanafuda - Original Sound Track",
       "status": "Upcoming",
@@ -88,6 +97,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783710/592c555b5e08d083df12634f610dca425dc3b1a3/capsule_616x353.jpg?t=1798422433",
       "url": "https://store.steampowered.com/app/5783710/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5644740",
+      "name": "Brawlmoot",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644740/2e2d6813d8a2bcb01b7c6573987b125b3d7faae8/capsule_616x353.jpg?t=1798412937",
+      "url": "https://store.steampowered.com/app/5644740/",
       "source": "Steam featured categories"
     },
     {
@@ -145,15 +163,6 @@
       "source": "Steam featured categories"
     },
     {
-      "id": "5808580",
-      "name": "Count Your Sheep",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5808580/8e1fc7620ee2c236704eec5dab7604b2405b99a5/capsule_616x353.jpg?t=1798391187",
-      "url": "https://store.steampowered.com/app/5808580/",
-      "source": "Steam featured categories"
-    },
-    {
       "id": "5790320",
       "name": "Crytter Crawlers Demo",
       "status": "Upcoming",
@@ -187,6 +196,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4033640/9a624da42fd3ef3aa8298ae00a92d8ed823260a6/capsule_616x353.jpg?t=1798471767",
       "url": "https://store.steampowered.com/app/4033640/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5773210",
+      "name": "DENSEWOOD",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5773210/53f0ec94963986c67830defe02eee20893de4ea6/capsule_616x353.jpg?t=1797265650",
+      "url": "https://store.steampowered.com/app/5773210/",
       "source": "Steam featured categories"
     },
     {
@@ -304,6 +322,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843550/c6f8845da7fcb362eeb7da78b2dbb26c994374cf/capsule_616x353.jpg?t=1797956625",
       "url": "https://store.steampowered.com/app/5843550/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5860730",
+      "name": "Gubble II Demo",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5860730/7e8edd8461459d9916b16db0398ebfd28a866e05/capsule_616x353.jpg?t=1797191918",
+      "url": "https://store.steampowered.com/app/5860730/",
       "source": "Steam featured categories"
     },
     {
@@ -496,21 +523,12 @@
       "source": "Steam featured categories"
     },
     {
-      "id": "5822370",
-      "name": "Moonflock",
+      "id": "5617640",
+      "name": "Monster Konbini: Tidy-Up",
       "status": "Upcoming",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822370/212d89067db6587d5fd7a865ad95d0ef0a722485/capsule_616x353.jpg?t=1797512825",
-      "url": "https://store.steampowered.com/app/5822370/",
-      "source": "Steam featured categories"
-    },
-    {
-      "id": "5695060",
-      "name": "No More BzZz",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695060/2b7f15204518e2fde30a4c1cbbeb79444488822c/capsule_616x353.jpg?t=1798437336",
-      "url": "https://store.steampowered.com/app/5695060/",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617640/6779bf5ba828fa13b6a9b5f4bddd4ae93d5fcd1e/capsule_616x353.jpg?t=1797066256",
+      "url": "https://store.steampowered.com/app/5617640/",
       "source": "Steam featured categories"
     },
     {
@@ -604,15 +622,6 @@
       "source": "Steam featured categories"
     },
     {
-      "id": "4179320",
-      "name": "Reflex Blitz",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4179320/8985de11b9e5ec62421eac36334e4bdbb7d57989/capsule_616x353.jpg?t=1797956274",
-      "url": "https://store.steampowered.com/app/4179320/",
-      "source": "Steam featured categories"
-    },
-    {
       "id": "3954480",
       "name": "Refund Simulator",
       "status": "Upcoming",
@@ -694,12 +703,39 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5630490",
+      "name": "Speedrun Controversy",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630490/e418a3262355dfd144253152e1d080b0cb396149/capsule_616x353.jpg?t=1798168327",
+      "url": "https://store.steampowered.com/app/5630490/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5033500",
       "name": "SPINDRIVE",
       "status": "Upcoming",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5033500/afd8d7f2cc4359a29af11a246ce3b2a80cc8b577/capsule_616x353.jpg?t=1797780993",
       "url": "https://store.steampowered.com/app/5033500/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5276390",
+      "name": "Suite Ranking!",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5276390/61af438ffcdc2bbbca50843c064bcabd57f27525/capsule_616x353.jpg?t=1797970310",
+      "url": "https://store.steampowered.com/app/5276390/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5295920",
+      "name": "Teeth Are Money",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5295920/d5c5a6c94e632bbbe7749d2fa641fffe5eb5d4ea/capsule_616x353.jpg?t=1798312317",
+      "url": "https://store.steampowered.com/app/5295920/",
       "source": "Steam featured categories"
     },
     {
@@ -745,6 +781,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458830/03608e809bbd0f59ce99d6ed205a5741c170153f/capsule_616x353.jpg?t=1797534045",
       "url": "https://store.steampowered.com/app/5458830/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5783420",
+      "name": "Tinta de Mana",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783420/aa7b8b0adc9ee751262cbf0daa09a6dafc070151/capsule_616x353.jpg?t=1798500051",
+      "url": "https://store.steampowered.com/app/5783420/",
       "source": "Steam featured categories"
     },
     {
@@ -844,6 +889,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5850260/38eb65f7bf0590e41fdbb6f42e37b581959c41bf/capsule_616x353.jpg?t=1798278724",
       "url": "https://store.steampowered.com/app/5850260/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5411590",
+      "name": "Your Presence Is Delaying Progress",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5411590/d6c7afae91a8f28d4d6d283292038fa4d86c7def/capsule_616x353.jpg?t=1798566636",
+      "url": "https://store.steampowered.com/app/5411590/",
       "source": "Steam featured categories"
     },
     {
@@ -1243,6 +1297,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5843540",
+      "name": "Big Push",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843540/305800f48d4b3fc3abe1bff24d7458778629b930/capsule_616x353.jpg?t=1798531791",
+      "url": "https://store.steampowered.com/app/5843540/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5258530",
       "name": "Billiards‌ soul",
       "status": "Released",
@@ -1387,6 +1450,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5808950",
+      "name": "Card Lands",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5808950/0301ba009ec959c9fb6d312486440e130a70495b/capsule_616x353.jpg?t=1798533558",
+      "url": "https://store.steampowered.com/app/5808950/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5603020",
       "name": "Carry Crew",
       "status": "Released",
@@ -1486,6 +1558,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5810010",
+      "name": "CIRCLE",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5810010/1c3e51b67f2e78f24e3e96d4f6e268248a5e9657/capsule_616x353.jpg?t=1798536078",
+      "url": "https://store.steampowered.com/app/5810010/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5793120",
       "name": "Clone Duel",
       "status": "Released",
@@ -1549,6 +1630,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5808580",
+      "name": "Count Your Sheep",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5808580/8e1fc7620ee2c236704eec5dab7604b2405b99a5/capsule_616x353.jpg?t=1798556409",
+      "url": "https://store.steampowered.com/app/5808580/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "3686020",
       "name": "Cozy Trails",
       "status": "Released",
@@ -1603,6 +1693,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5737160",
+      "name": "Cyborgnator",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5737160/a33c645d6398abe07ea063b92a95372831bf771b/capsule_616x353.jpg?t=1798528323",
+      "url": "https://store.steampowered.com/app/5737160/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5643400",
       "name": "Cyclomachy",
       "status": "Released",
@@ -1627,6 +1726,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741510/c66518a9ee2b9a1b00b319a1fbbe7eac438811e9/capsule_616x353.jpg?t=1798160771",
       "url": "https://store.steampowered.com/app/4741510/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4671270",
+      "name": "Data Breach Inc.",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4671270/58eb7acd64d0101e646c68eae00c27af1e14072f/capsule_616x353.jpg?t=1798553203",
+      "url": "https://store.steampowered.com/app/4671270/",
       "source": "Steam featured categories"
     },
     {
@@ -1783,6 +1891,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5767420",
+      "name": "DISCIPLES OF CANADA 2",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767420/a4a180faaf47fbb6ef27c966eb2a92ab1306b604/capsule_616x353.jpg?t=1798554564",
+      "url": "https://store.steampowered.com/app/5767420/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5804740",
       "name": "Dome Sweet Dome",
       "status": "Released",
@@ -1924,6 +2041,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4943900/da783192f4c216fe93aac04c8e1caf534f30e64b/capsule_616x353.jpg?t=1798193231",
       "url": "https://store.steampowered.com/app/4943900/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5792500",
+      "name": "Escalation: Storm the Fort",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5792500/1ac0a1973026c5392045feba3eb00d101b6f92f0/capsule_616x353.jpg?t=1798538266",
+      "url": "https://store.steampowered.com/app/5792500/",
       "source": "Steam featured categories"
     },
     {
@@ -2086,6 +2212,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733600/c5967c07b4f7033bd286982152f757bc11b59e5b/capsule_616x353.jpg?t=1798100301",
       "url": "https://store.steampowered.com/app/5733600/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5815950",
+      "name": "From Rags to Riches",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5815950/6dafcd0fc6565764edfb735d49a80f85dcb9576b/capsule_616x353.jpg?t=1798531458",
+      "url": "https://store.steampowered.com/app/5815950/",
       "source": "Steam featured categories"
     },
     {
@@ -2320,6 +2455,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673950/f8ae0cab1117c99c0e6283caa357c37b21d3bdef/capsule_616x353.jpg?t=1798056664",
       "url": "https://store.steampowered.com/app/5673950/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5707940",
+      "name": "HOMELEY",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707940/6c2c198158aefb468887c94d71b4546c1f1cec74/capsule_616x353.jpg?t=1798534407",
+      "url": "https://store.steampowered.com/app/5707940/",
       "source": "Steam featured categories"
     },
     {
@@ -2791,6 +2935,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5822370",
+      "name": "Moonflock",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5822370/212d89067db6587d5fd7a865ad95d0ef0a722485/capsule_616x353.jpg?t=1798550445",
+      "url": "https://store.steampowered.com/app/5822370/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5737190",
       "name": "MOTHERSHIP Defence",
       "status": "Released",
@@ -2863,6 +3016,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "3705840",
+      "name": "My Desktop Friend",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3705840/a0494f3b719847ae4be233420e52b71a15502831/capsule_616x353.jpg?t=1798551006",
+      "url": "https://store.steampowered.com/app/3705840/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4924050",
       "name": "My Highly Educated Sub: Female Dean",
       "status": "Released",
@@ -2923,6 +3085,24 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811120/b888d159fd260913b164a8be49d83c2acf157c7d/capsule_616x353.jpg?t=1798358453",
       "url": "https://store.steampowered.com/app/5811120/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5464180",
+      "name": "Night Study: Korean Ghost Stories",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5464180/57933277ebeb6006d621da742f4d704c35984cfc/capsule_616x353.jpg?t=1798546695",
+      "url": "https://store.steampowered.com/app/5464180/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5695060",
+      "name": "No More BzZz",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695060/2b7f15204518e2fde30a4c1cbbeb79444488822c/capsule_616x353.jpg?t=1798541644",
+      "url": "https://store.steampowered.com/app/5695060/",
       "source": "Steam featured categories"
     },
     {
@@ -3223,6 +3403,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5742380",
+      "name": "Raid Squad RPG",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5742380/be929791afe523dc829614b01d9859e59eec69d4/capsule_616x353.jpg?t=1798552888",
+      "url": "https://store.steampowered.com/app/5742380/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4942440",
       "name": "RAIDEN FIGHTERS JET REMIX",
       "status": "Released",
@@ -3250,6 +3439,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4179320",
+      "name": "Reflex Blitz",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4179320/8985de11b9e5ec62421eac36334e4bdbb7d57989/capsule_616x353.jpg?t=1798545596",
+      "url": "https://store.steampowered.com/app/4179320/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "2836310",
       "name": "Refrega",
       "status": "Released",
@@ -3265,6 +3463,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174850/0c9a7baddea2e3e3beacf55110644e8a2d2ad7b4/capsule_616x353.jpg?t=1798051779",
       "url": "https://store.steampowered.com/app/5174850/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5534040",
+      "name": "RESTORE.EXE",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534040/662efa12f451a90ff8c969e3027be6565a76fa42/capsule_616x353.jpg?t=1798550924",
+      "url": "https://store.steampowered.com/app/5534040/",
       "source": "Steam featured categories"
     },
     {
@@ -3319,6 +3526,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5611750/1d8174a60ab8033deb15602814930b4be3bb58fd/capsule_616x353.jpg?t=1798391454",
       "url": "https://store.steampowered.com/app/5611750/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5811290",
+      "name": "Royal RPS Duel",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811290/7b607c7d79754c36619e8b3729bce65a6f7a1a23/capsule_616x353.jpg?t=1798542391",
+      "url": "https://store.steampowered.com/app/5811290/",
       "source": "Steam featured categories"
     },
     {
@@ -3391,6 +3607,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5429600/fddc8ee2d9a61b35fd82b2645dab452333c2993c/capsule_616x353.jpg?t=1798236225",
       "url": "https://store.steampowered.com/app/5429600/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4957170",
+      "name": "Sea Drifter",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957170/604135d4b9baf1cb96794c7724ff0a834a680f25/capsule_616x353.jpg?t=1798552681",
+      "url": "https://store.steampowered.com/app/4957170/",
       "source": "Steam featured categories"
     },
     {
@@ -3799,6 +4024,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5192810",
+      "name": "Swervle",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192810/600fa0b355c1ccd2b79fc7e356be4db23f0cf213/capsule_616x353.jpg?t=1798557713",
+      "url": "https://store.steampowered.com/app/5192810/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5073470",
       "name": "Tactical Tile Breaker Incremental",
       "status": "Released",
@@ -4051,6 +4285,24 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5802250",
+      "name": "Three Kingdoms Founder",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5802250/643bcb93d0a7b458571f2e05e5d47afa6ba0afcd/capsule_616x353.jpg?t=1798532865",
+      "url": "https://store.steampowered.com/app/5802250/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "3977770",
+      "name": "Tiara",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3977770/2d46697e11530cf164b64367f772b3faee43cdb7/capsule_616x353.jpg?t=1798550501",
+      "url": "https://store.steampowered.com/app/3977770/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5935970",
       "name": "Ticker & Trade - Free Starter Pack",
       "status": "Released",
@@ -4111,6 +4363,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671860/953bbecaa27e4b483e6f2ee1752ca910e895035f/capsule_616x353.jpg?t=1798465258",
       "url": "https://store.steampowered.com/app/5671860/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5811070",
+      "name": "TOWERBREAK: Ten Floors of Fury",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811070/bd7b090d090b1c35944944fba4967aafc11228c3/capsule_616x353.jpg?t=1798543735",
+      "url": "https://store.steampowered.com/app/5811070/",
       "source": "Steam featured categories"
     },
     {
@@ -4264,6 +4525,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4258170/c15a8ffd75ff51e572480a4453b101c4edbd04de/capsule_616x353.jpg?t=1798184973",
       "url": "https://store.steampowered.com/app/4258170/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5796000",
+      "name": "Warlock Arena",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796000/261b1ac65fae48a1bd4a99438e1fa15e35b46b4d/capsule_616x353.jpg?t=1798546129",
+      "url": "https://store.steampowered.com/app/5796000/",
       "source": "Steam featured categories"
     },
     {
