@@ -239,7 +239,7 @@
       "name": "Desktop Planet",
       "status": "Upcoming",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593890/81809fd04d665d9f8c7570b13a46623f0d88bc6b/capsule_616x353.jpg?t=1798023640",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593890/81809fd04d665d9f8c7570b13a46623f0d88bc6b/capsule_616x353.jpg?t=1798600074",
       "url": "https://store.steampowered.com/app/4593890/",
       "source": "Steam featured categories"
     },
@@ -1285,6 +1285,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618090/c229cd3d52619129ae14b1d0ee246ed2a6e65c2f/capsule_616x353.jpg?t=1798121882",
       "url": "https://store.steampowered.com/app/5618090/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5669640",
+      "name": "Basement to Mars",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669640/ef5fe5a8b67c27d0680559af5b41647a83608632/capsule_616x353.jpg?t=1798596912",
+      "url": "https://store.steampowered.com/app/5669640/",
       "source": "Steam featured categories"
     },
     {
@@ -2935,6 +2944,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5646500",
+      "name": "Love in the Time of Regime Change",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646500/80eea5c1edd3c45eb42df07049f1c4cef0ea8a55/capsule_616x353.jpg?t=1798567892",
+      "url": "https://store.steampowered.com/app/5646500/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5761910",
       "name": "Lovin Lemons",
       "status": "Released",
@@ -3101,7 +3119,7 @@
       "name": "MONSTER WAR: Clicker & RPG",
       "status": "Released",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3869980/d655ee094d6b2b09915ec585fb92ac420c71204c/capsule_616x353.jpg?t=1798573673",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3869980/04ed6127c9d662299bc6bbdc785987dca1bb8f53/capsule_616x353.jpg?t=1798601222",
       "url": "https://store.steampowered.com/app/3869980/",
       "source": "Steam featured categories"
     },
@@ -3265,6 +3283,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5811120/b888d159fd260913b164a8be49d83c2acf157c7d/capsule_616x353.jpg?t=1798358453",
       "url": "https://store.steampowered.com/app/5811120/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5698260",
+      "name": "NeonWave Casino",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5698260/7f3fd167c8818af24c9cbebb7b57fbe5e41e444a/capsule_616x353.jpg?t=1798585039",
+      "url": "https://store.steampowered.com/app/5698260/",
       "source": "Steam featured categories"
     },
     {
@@ -4447,6 +4474,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5584260",
+      "name": "The Last Sentinel",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584260/41acd74426a42d5ef34c07d1513526e1b024675c/capsule_616x353.jpg?t=1798586625",
+      "url": "https://store.steampowered.com/app/5584260/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5360810",
       "name": "The Last Vending Machine",
       "status": "Released",
@@ -4615,6 +4651,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5681530/2b5852b1fad7fa6e154ba0bdf4c8df8282f66e20/capsule_616x353.jpg?t=1798120927",
       "url": "https://store.steampowered.com/app/5681530/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5119860",
+      "name": "Toast Cat: Scratch & Win",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5119860/564270b29720ec49fd7f100616e5d287c416aa85/capsule_616x353.jpg?t=1798597678",
+      "url": "https://store.steampowered.com/app/5119860/",
       "source": "Steam featured categories"
     },
     {
@@ -4993,6 +5038,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117110/6614a5ca55d599a7c570e1936ebbcb5d333102d7/capsule_616x353.jpg?t=1798517756",
       "url": "https://store.steampowered.com/app/5117110/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5218790",
+      "name": "任意杂货铺",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5218790/634e3aa2a763edeb224170b83681bc0a8a8b9b63/capsule_616x353.jpg?t=1798586709",
+      "url": "https://store.steampowered.com/app/5218790/",
       "source": "Steam featured categories"
     },
     {
