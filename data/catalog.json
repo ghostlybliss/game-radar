@@ -244,15 +244,6 @@
       "source": "Steam featured categories"
     },
     {
-      "id": "4030300",
-      "name": "CMD PROMPT",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4030300/b2bbda1e3b51c97042d0f080ec8b5de83c5dfeaf/capsule_616x353.jpg?t=1797299900",
-      "url": "https://store.steampowered.com/app/4030300/",
-      "source": "Steam featured categories"
-    },
-    {
       "id": "5764730",
       "name": "Cold Shoulder",
       "status": "Upcoming",
@@ -691,15 +682,6 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5450050/84d63bc280d53d1b0b6c77c74ced09d8831598d7/capsule_616x353.jpg?t=1798442322",
       "url": "https://store.steampowered.com/app/5450050/",
-      "source": "Steam featured categories"
-    },
-    {
-      "id": "4938590",
-      "name": "IN",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938590/e91b3915c3bb2949eb45cb67cf0160a9ca9bf3cd/capsule_616x353.jpg?t=1798008816",
-      "url": "https://store.steampowered.com/app/4938590/",
       "source": "Steam featured categories"
     },
     {
@@ -1204,6 +1186,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617620/03e567cac30f0349ac11e35dfbd97b64873e0e7d/capsule_616x353.jpg?t=1794585802",
       "url": "https://store.steampowered.com/app/5617620/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5596740",
+      "name": "STARSHIP COMMAND 2026",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596740/8a806fdcf5ffdfe1d6e03bedaf72c83e1ed11063/capsule_616x353.jpg?t=1797607674",
+      "url": "https://store.steampowered.com/app/5596740/",
       "source": "Steam featured categories"
     },
     {
@@ -2071,6 +2062,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5862660",
+      "name": "ASHVIVOR",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5862660/cc992adeb68baf538fef4f57551b75897bbae68a/capsule_616x353.jpg?t=1798880440",
+      "url": "https://store.steampowered.com/app/5862660/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5862550",
       "name": "ATONEMENT",
       "status": "Released",
@@ -2113,6 +2113,24 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5805550/bce595c18e6cb70dd382ef6cb35bc6c4494bff27/capsule_616x353.jpg?t=1798882629",
       "url": "https://store.steampowered.com/app/5805550/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5519710",
+      "name": "Bach For More Words 2",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519710/844d4ebc379c273c8c4c05c4fdf5f85ee3302eb8/capsule_616x353.jpg?t=1798901291",
+      "url": "https://store.steampowered.com/app/5519710/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5519720",
+      "name": "Bach For More Words 3",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5519720/672999d5c2ee3ef251b3cd10029a8e5f834fa484/capsule_616x353.jpg?t=1798901375",
+      "url": "https://store.steampowered.com/app/5519720/",
       "source": "Steam featured categories"
     },
     {
@@ -2764,6 +2782,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5838620",
+      "name": "Clawstorm: Cat Horde Survival",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5838620/1a75218d6cef906ccd21cb54209c8ced522d5196/capsule_616x353.jpg?t=1798897701",
+      "url": "https://store.steampowered.com/app/5838620/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5844500",
       "name": "Clean Your Sh*t",
       "status": "Released",
@@ -2788,6 +2815,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5704650/d9fffdf53ab7095d2b272139b0f43a57677b8ab4/capsule_616x353.jpg?t=1798422069",
       "url": "https://store.steampowered.com/app/5704650/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4030300",
+      "name": "CMD PROMPT",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4030300/b2bbda1e3b51c97042d0f080ec8b5de83c5dfeaf/capsule_616x353.jpg?t=1798867897",
+      "url": "https://store.steampowered.com/app/4030300/",
       "source": "Steam featured categories"
     },
     {
@@ -3412,6 +3448,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "3719890",
+      "name": "Dude Called Barry",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3719890/2350a31d6e8fd6d23953443dca53a107a28b7d49/capsule_616x353.jpg?t=1798905655",
+      "url": "https://store.steampowered.com/app/3719890/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5818110",
       "name": "Dundustry",
       "status": "Released",
@@ -3655,6 +3700,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5501150",
+      "name": "Expendable Drillers",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5501150/a3a27c90198d3908dd4e2619106f208339e1bc93/capsule_616x353.jpg?t=1798893755",
+      "url": "https://store.steampowered.com/app/5501150/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5184500",
       "name": "F-2 MISSIONS: CASE ONE",
       "status": "Released",
@@ -3688,6 +3742,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4766400/de64be28d7b61dc882c96caa7bd4fe3e33382c97/capsule_616x353.jpg?t=1798613639",
       "url": "https://store.steampowered.com/app/4766400/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4913950",
+      "name": "Fantasy Camp Builder",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4913950/bfdee581055ed7c708285b7194a62c3cecf92d6c/capsule_616x353.jpg?t=1798886165",
+      "url": "https://store.steampowered.com/app/4913950/",
       "source": "Steam featured categories"
     },
     {
@@ -3769,6 +3832,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5652210/b023131ab04e692ed4bba4c7884f59150d0cc03b/capsule_616x353.jpg?t=1798566188",
       "url": "https://store.steampowered.com/app/5652210/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5508810",
+      "name": "Five Crazy Nights",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508810/a3052ddd90e1f8544440bcfc13c12f17a47b2bc8/capsule_616x353.jpg?t=1798866437",
+      "url": "https://store.steampowered.com/app/5508810/",
       "source": "Steam featured categories"
     },
     {
@@ -3913,6 +3985,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4700040/939831752bd5e30ac76c56f0e4e30f71d84587f5/capsule_616x353.jpg?t=1798652979",
       "url": "https://store.steampowered.com/app/4700040/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5644700",
+      "name": "Full Stretch",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5644700/98f2a2cbfbf203984e00545038eb8a3060f6f0ad/capsule_616x353.jpg?t=1798890452",
+      "url": "https://store.steampowered.com/app/5644700/",
       "source": "Steam featured categories"
     },
     {
@@ -4084,6 +4165,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384870/d3cdd9d260a15323f41d22db897c3c90c5296e2f/capsule_616x353.jpg?t=1798805903",
       "url": "https://store.steampowered.com/app/5384870/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5866710",
+      "name": "Going Going Ghoul",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5866710/5cc5e3e1b2af79036e87dd6d6c4efd3d542eb4b6/capsule_616x353.jpg?t=1798906909",
+      "url": "https://store.steampowered.com/app/5866710/",
       "source": "Steam featured categories"
     },
     {
@@ -4393,6 +4483,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4938590",
+      "name": "IN",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4938590/e91b3915c3bb2949eb45cb67cf0160a9ca9bf3cd/capsule_616x353.jpg?t=1798878935",
+      "url": "https://store.steampowered.com/app/4938590/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5956470",
       "name": "INCORP: GIANT + GNOME DLC",
       "status": "Released",
@@ -4534,6 +4633,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5690530/4cab189b93ff814a4a7f22e7a978ae2c73fbd8ff/capsule_616x353.jpg?t=1798287782",
       "url": "https://store.steampowered.com/app/5690530/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5854810",
+      "name": "Jingle Belts",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5854810/063f75bc96099adcc737034fea6220ff73a188d3/capsule_616x353.jpg?t=1798891729",
+      "url": "https://store.steampowered.com/app/5854810/",
       "source": "Steam featured categories"
     },
     {
@@ -4714,6 +4822,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3584880/5d6fb444129cae4584d8b50fb425008175886274/capsule_616x353.jpg?t=1798198233",
       "url": "https://store.steampowered.com/app/3584880/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5584560",
+      "name": "Lahmacun Master: Turkish Cooking Game",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584560/70fced09092881ca9ca8661ad0577d18f24d8c04/capsule_616x353.jpg?t=1798905729",
+      "url": "https://store.steampowered.com/app/5584560/",
       "source": "Steam featured categories"
     },
     {
@@ -4975,6 +5092,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5761910/6f292214829da4689a7d4a04df5811ac263e7c17/capsule_616x353.jpg?t=1798129483",
       "url": "https://store.steampowered.com/app/5761910/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5865320",
+      "name": "LUCKLESS",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5865320/bc5f0b01728b8cfa22fd89f4b4dda05cc43cd1aa/capsule_616x353.jpg?t=1798886525",
+      "url": "https://store.steampowered.com/app/5865320/",
       "source": "Steam featured categories"
     },
     {
@@ -5626,6 +5752,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "2998570",
+      "name": "Oops & Hoops",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2998570/be5c04d6ca31c0cf612bcf38c96d000ae8930673/capsule_616x353.jpg?t=1798878523",
+      "url": "https://store.steampowered.com/app/2998570/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5129020",
       "name": "Operation Night Shift 2",
       "status": "Released",
@@ -5722,6 +5857,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628260/03c83c712ff51a76b19fb34bc7919e9ffbd9cca3/capsule_616x353.jpg?t=1798864119",
       "url": "https://store.steampowered.com/app/5628260/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "3594910",
+      "name": "Parkour Festival",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3594910/41f3149f2739d664988a650a766b131c2848560e/capsule_616x353.jpg?t=1798901900",
+      "url": "https://store.steampowered.com/app/3594910/",
       "source": "Steam featured categories"
     },
     {
@@ -6175,6 +6319,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5874470",
+      "name": "RichBound",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5874470/77f49afc9027097e2cabf965b7fa14316d1edb1b/capsule_616x353.jpg?t=1798876909",
+      "url": "https://store.steampowered.com/app/5874470/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5839800",
       "name": "Rise to Aim",
       "status": "Released",
@@ -6325,6 +6478,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2752030/aa70559c0f009b426cf4bbd32985ec54388103a7/capsule_616x353.jpg?t=1798617890",
       "url": "https://store.steampowered.com/app/2752030/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5677480",
+      "name": "Sand Hawk",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5677480/f98c8e06a8e29125000fe88217806bb99d5293a4/capsule_616x353.jpg?t=1798898661",
+      "url": "https://store.steampowered.com/app/5677480/",
       "source": "Steam featured categories"
     },
     {
@@ -6526,6 +6688,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5819380",
+      "name": "Shotgun Climber",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5819380/2e6fe93a58251fa932f8c52057e0fdd4bc981e49/capsule_616x353.jpg?t=1798891630",
+      "url": "https://store.steampowered.com/app/5819380/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5342180",
       "name": "Shovel That Snow: Nordic Cleaner",
       "status": "Released",
@@ -6712,6 +6883,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4682940/7770a1a89bb8e7b93143f0c06b70f1b8433f3f0e/capsule_616x353.jpg?t=1798098097",
       "url": "https://store.steampowered.com/app/4682940/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "3883470",
+      "name": "SOR.OP: Dark Shades",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3883470/80507736d7301c3679b3fa9b6155b87bcfb4e82a/capsule_616x353.jpg?t=1798907176",
+      "url": "https://store.steampowered.com/app/3883470/",
       "source": "Steam featured categories"
     },
     {
@@ -7189,6 +7369,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564380/d1cfea7d356c01e8ddd5aad9446566dfee673048/capsule_616x353.jpg?t=1798165824",
       "url": "https://store.steampowered.com/app/3564380/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "3789490",
+      "name": "The Embassy",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3789490/5b22caedc6c6f771f080248b0d528845d52e07a9/capsule_616x353.jpg?t=1798897944",
+      "url": "https://store.steampowered.com/app/3789490/",
       "source": "Steam featured categories"
     },
     {
@@ -8011,6 +8200,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5858630",
+      "name": "Where Star Lands",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5858630/09dc68f685be5be75b622f9535cbc84fdaaad115/capsule_616x353.jpg?t=1798903511",
+      "url": "https://store.steampowered.com/app/5858630/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5668090",
       "name": "WhiskerRoam: Desktop Cat",
       "status": "Released",
@@ -8359,6 +8557,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5619810/a5148b7c3f5593b75167c4fe0ce8edffe596965b/capsule_616x353.jpg?t=1798618040",
       "url": "https://store.steampowered.com/app/5619810/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5800120",
+      "name": "网吧生存记",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5800120/3c4414a80e506b059f1368182e92957a634d5400/capsule_616x353.jpg?t=1798884791",
+      "url": "https://store.steampowered.com/app/5800120/",
       "source": "Steam featured categories"
     },
     {
