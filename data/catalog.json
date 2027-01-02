@@ -397,15 +397,6 @@
       "source": "Steam featured categories"
     },
     {
-      "id": "4535750",
-      "name": "Dragon Eggs: Survivors",
-      "status": "Upcoming",
-      "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535750/f3beb397b3b4802dd54955401ad775bbbd364384/capsule_616x353.jpg?t=1793262938",
-      "url": "https://store.steampowered.com/app/4535750/",
-      "source": "Steam featured categories"
-    },
-    {
       "id": "5668480",
       "name": "Drawtown: A Cozy Paper Town",
       "status": "Upcoming",
@@ -439,6 +430,33 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632160/f659d7ff239327d466202d2250bbb2f5315dc96a/capsule_616x353.jpg?t=1795559221",
       "url": "https://store.steampowered.com/app/5632160/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5632170",
+      "name": "Drive Beyond Horizons City Scar",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632170/f659d7ff239327d466202d2250bbb2f5315dc96a/capsule_616x353.jpg?t=1795559237",
+      "url": "https://store.steampowered.com/app/5632170/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5632200",
+      "name": "Drive Beyond Horizons City SCAR20",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632200/f659d7ff239327d466202d2250bbb2f5315dc96a/capsule_616x353.jpg?t=1795559282",
+      "url": "https://store.steampowered.com/app/5632200/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5632180",
+      "name": "Drive Beyond Horizons City Shotgun",
+      "status": "Upcoming",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5632180/f659d7ff239327d466202d2250bbb2f5315dc96a/capsule_616x353.jpg?t=1795559254",
+      "url": "https://store.steampowered.com/app/5632180/",
       "source": "Steam featured categories"
     },
     {
@@ -1927,6 +1945,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5190360",
+      "name": "Anima PlayDEX",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190360/3341999a4c2a2166fecc96a34cad6e57f0a4adb9/capsule_616x353.jpg?t=1798850819",
+      "url": "https://store.steampowered.com/app/5190360/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5795750",
       "name": "Animal Farm Early Learning Preschool Numbers Game for Kids & Toddlers",
       "status": "Released",
@@ -2077,6 +2104,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5714680/5d5e15c15b3d15d61e98f7fd128016850f41adf0/capsule_616x353.jpg?t=1798124437",
       "url": "https://store.steampowered.com/app/5714680/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5805550",
+      "name": "Avocado Grapple",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5805550/bce595c18e6cb70dd382ef6cb35bc6c4494bff27/capsule_616x353.jpg?t=1798882629",
+      "url": "https://store.steampowered.com/app/5805550/",
       "source": "Steam featured categories"
     },
     {
@@ -2275,6 +2311,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5899360/09de5ea2bd926c3cfd5f038e1026993eef4ce953/capsule_616x353.jpg?t=1798744690",
       "url": "https://store.steampowered.com/app/5899360/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5763600",
+      "name": "Blackout",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5763600/aa0c32692f68611d3fefa469d6d937ab77011747/capsule_616x353.jpg?t=1798865688",
+      "url": "https://store.steampowered.com/app/5763600/",
       "source": "Steam featured categories"
     },
     {
@@ -2548,6 +2593,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5858920",
+      "name": "CASINO SMASH",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5858920/e99ba5379301e90896a2ae92f1ddfd4134e96476/capsule_616x353.jpg?t=1798874534",
+      "url": "https://store.steampowered.com/app/5858920/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5417450",
       "name": "Cat's Endless Stroll",
       "status": "Released",
@@ -2590,6 +2644,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3754310/4cdf69a3edfb020a45ea1115b8c53c6f18df6947/capsule_616x353.jpg?t=1798227814",
       "url": "https://store.steampowered.com/app/3754310/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4602110",
+      "name": "Chains of Vithra",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4602110/f6e385eb8d59e07e220a44c0975f14606b99c493/capsule_616x353.jpg?t=1798847671",
+      "url": "https://store.steampowered.com/app/4602110/",
       "source": "Steam featured categories"
     },
     {
@@ -2953,6 +3016,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5459930",
+      "name": "DAYSOWN",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5459930/3f6884579bb0baf4ddef9cc3ea8560a354d7e83a/capsule_616x353.jpg?t=1798865936",
+      "url": "https://store.steampowered.com/app/5459930/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5732400",
       "name": "Dead Friendly",
       "status": "Released",
@@ -3268,6 +3340,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4535750",
+      "name": "Dragon Eggs: Survivors",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4535750/f3beb397b3b4802dd54955401ad775bbbd364384/capsule_616x353.jpg?t=1798860384",
+      "url": "https://store.steampowered.com/app/4535750/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5770790",
       "name": "Drain The Pool!",
       "status": "Released",
@@ -3337,6 +3418,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5818110/76dc0a6fc81c45191183b28c70d628f0fe721de8/capsule_616x353.jpg?t=1798823003",
       "url": "https://store.steampowered.com/app/5818110/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5845530",
+      "name": "Dungeon Agents",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5845530/03efb998a815e6d4a2ed333d4157ffbb8eb1f939/capsule_616x353.jpg?t=1798865084",
+      "url": "https://store.steampowered.com/app/5845530/",
       "source": "Steam featured categories"
     },
     {
@@ -4312,6 +4402,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5956460",
+      "name": "INCORP: GNOME DLC",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5956460/cacfb79f1679c549c82528308b98457e04709e50/capsule_616x353.jpg?t=1798841278",
+      "url": "https://store.steampowered.com/app/5956460/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4733470",
       "name": "Infinite Loop",
       "status": "Released",
@@ -4321,12 +4420,30 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "1605140",
+      "name": "Insane Town",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1605140/f44fbaa5fef3c519421051d71afe8067293af962/capsule_616x353.jpg?t=1798859640",
+      "url": "https://store.steampowered.com/app/1605140/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "4387550",
       "name": "International Waters",
       "status": "Released",
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4387550/040595bb8a68120f2dc02ef9f35bd93144c4ddd9/capsule_616x353.jpg?t=1798653587",
       "url": "https://store.steampowered.com/app/4387550/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5528050",
+      "name": "Iris Studio",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528050/2965f39fe5f428a8b6565f77db77a2e298ddf0c3/capsule_616x353.jpg?t=1798882305",
+      "url": "https://store.steampowered.com/app/5528050/",
       "source": "Steam featured categories"
     },
     {
@@ -4552,6 +4669,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5594910/51f9f1f4f6d8eb7c6e76216d4517c4b8c504a40f/capsule_616x353.jpg?t=1798732744",
       "url": "https://store.steampowered.com/app/5594910/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5043370",
+      "name": "Konbini Shift",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5043370/220bd7d833000a9e7efdf6db84ebca0a20bc7816/capsule_616x353.jpg?t=1798848396",
+      "url": "https://store.steampowered.com/app/5043370/",
       "source": "Steam featured categories"
     },
     {
@@ -5594,7 +5720,7 @@
       "name": "Paradox Shift",
       "status": "Released",
       "date": null,
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628260/03c83c712ff51a76b19fb34bc7919e9ffbd9cca3/capsule_616x353.jpg?t=1798856229",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5628260/03c83c712ff51a76b19fb34bc7919e9ffbd9cca3/capsule_616x353.jpg?t=1798864119",
       "url": "https://store.steampowered.com/app/5628260/",
       "source": "Steam featured categories"
     },
@@ -5605,6 +5731,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5704030/9526b3b135359e9983c421e99f34940769370a77/capsule_616x353.jpg?t=1798070828",
       "url": "https://store.steampowered.com/app/5704030/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5841580",
+      "name": "Patodromo Quack To A Billion",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5841580/7331edb668f7d5de5aa5ccecb544b2f8ff6b87b0/capsule_616x353.jpg?t=1798857330",
+      "url": "https://store.steampowered.com/app/5841580/",
       "source": "Steam featured categories"
     },
     {
@@ -6994,6 +7129,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "4841980",
+      "name": "That Letter",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4841980/e7e495614dbf4319b19c1cb574325cfe5fb6d295/capsule_616x353.jpg?t=1798842941",
+      "url": "https://store.steampowered.com/app/4841980/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5784420",
       "name": "That Mini Putt Game",
       "status": "Released",
@@ -7027,6 +7171,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685240/aaca7fc341be8b03f7e14653b950391a6d404538/capsule_616x353.jpg?t=1798677525",
       "url": "https://store.steampowered.com/app/5685240/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5830470",
+      "name": "The Earth Is a Cube",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5830470/f7b5b04194614f18921348c62255c9c258d2c8e9/capsule_616x353.jpg?t=1798877441",
+      "url": "https://store.steampowered.com/app/5830470/",
       "source": "Steam featured categories"
     },
     {
@@ -7306,6 +7459,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5769260/8f459def481c7234af275f5516a6276556dfc3f8/capsule_616x353.jpg?t=1798134233",
       "url": "https://store.steampowered.com/app/5769260/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5807970",
+      "name": "Three Kingdoms Defense",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5807970/43b4af6fa946fb92e71c63afa3a4bbf1fb0a9a31/capsule_616x353.jpg?t=1798881524",
+      "url": "https://store.steampowered.com/app/5807970/",
       "source": "Steam featured categories"
     },
     {
@@ -7903,6 +8065,15 @@
       "source": "Steam featured categories"
     },
     {
+      "id": "5714400",
+      "name": "Witch Potion Shop",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5714400/046c386b3d8485bdbaa4ba242dae0328b719b6f6/capsule_616x353.jpg?t=1798853663",
+      "url": "https://store.steampowered.com/app/5714400/",
+      "source": "Steam featured categories"
+    },
+    {
       "id": "5822120",
       "name": "Wok Battle",
       "status": "Released",
@@ -7999,6 +8170,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219030/5ab52107134f9fcdeecb67b9d56b7b5ca23d943c/capsule_616x353.jpg?t=1798186904",
       "url": "https://store.steampowered.com/app/5219030/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "4981450",
+      "name": "ZERO TRUST",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4981450/31e9c2c725569ce22ad8bfce9a198b64a6fcbf85/capsule_616x353.jpg?t=1798885673",
+      "url": "https://store.steampowered.com/app/4981450/",
       "source": "Steam featured categories"
     },
     {
@@ -8125,6 +8305,15 @@
       "date": null,
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5765590/b54c9de77cf35557f2a0151a0a531881810f7f88/capsule_616x353.jpg?t=1798124427",
       "url": "https://store.steampowered.com/app/5765590/",
+      "source": "Steam featured categories"
+    },
+    {
+      "id": "5607920",
+      "name": "弗朗辛Francine",
+      "status": "Released",
+      "date": null,
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5607920/5cf56263cd8e31701194e47e3beec0e811aee94b/capsule_616x353.jpg?t=1798886093",
+      "url": "https://store.steampowered.com/app/5607920/",
       "source": "Steam featured categories"
     },
     {
